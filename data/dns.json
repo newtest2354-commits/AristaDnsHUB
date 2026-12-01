@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-11-13T03:51:19.517249+00:00",
-  "total": 986,
+  "updated_at": "2026-12-01T12:39:58.673360+00:00",
+  "total": 985,
   "categories": {
     "AdBlock": 60,
     "Adult Filter": 38,
@@ -9,7 +9,7 @@
     "Malware": 38,
     "Private": 2,
     "Security": 56,
-    "Standard": 804,
+    "Standard": 803,
     "Unfiltered": 71
   },
   "dns": [
@@ -17182,11 +17182,11 @@
       "path": "/dns-query"
     },
     {
-      "id": "681514d46fc3693911387991f5f09828",
+      "id": "22e693e24a34d201e44d1ab91202afc8",
       "address": "dns.hostux.net",
       "type": "DoH",
-      "provider": "hostux.net",
-      "name": "hostux.net",
+      "provider": "hostuxdns",
+      "name": "hostuxdns",
       "sources": [
         "curl"
       ],
@@ -17199,31 +17199,10 @@
       ],
       "status": "active",
       "doh_url": "https://dns.hostux.net/dns-query",
-      "description": "DoH server provided by Hostux.net",
+      "description": "DoH server provided by HostuxDNS",
       "hostname": "dns.hostux.net",
       "port": 443,
       "path": "/dns-query"
-    },
-    {
-      "id": "144d64e5ab23efe899a323a33c07eca4",
-      "address": "hostux.net",
-      "type": "DoT",
-      "provider": "hostux.net",
-      "name": "hostux.net",
-      "sources": [
-        "curl"
-      ],
-      "categories": [
-        "Standard"
-      ],
-      "protocols": [
-        "DNS",
-        "DoT"
-      ],
-      "status": "active",
-      "dot": "hostux.net",
-      "description": "DoT server provided by Hostux.net",
-      "hostname": "hostux.net"
     },
     {
       "id": "50ee9136e9d8c460a41b2a9023ffa1f2",
