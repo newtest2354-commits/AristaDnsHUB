@@ -1,15 +1,15 @@
 {
   "version": 1,
-  "updated_at": "2026-12-01T12:39:58.673360+00:00",
-  "total": 985,
+  "updated_at": "2026-12-02T18:50:52.805772+00:00",
+  "total": 933,
   "categories": {
-    "AdBlock": 60,
-    "Adult Filter": 38,
-    "Family": 32,
-    "Malware": 38,
+    "AdBlock": 63,
+    "Adult Filter": 39,
+    "Family": 33,
+    "Malware": 39,
     "Private": 2,
-    "Security": 56,
-    "Standard": 803,
+    "Security": 58,
+    "Standard": 747,
     "Unfiltered": 71
   },
   "dns": [
@@ -695,29 +695,6 @@
       "doh_url": "https://123.184.198.22/dns-query",
       "description": "Alibaba Cloud Public DNS resolver. Operated by Alibaba Cloud for mainland China, with domestic, Hong Kong and overseas access nodes. Homepage: https://alidns.com Warning: GFW filtering rules are applied by this resolver.",
       "hostname": "123.184.198.22",
-      "port": 443,
-      "path": "/dns-query"
-    },
-    {
-      "id": "8dc546a211124b8bacd35097335dd081",
-      "address": "113.142.83.132",
-      "type": "IPv4",
-      "provider": "alidns-doh",
-      "name": "alidns-doh",
-      "sources": [
-        "dnscrypt"
-      ],
-      "categories": [
-        "Standard"
-      ],
-      "protocols": [
-        "DNS",
-        "DoH"
-      ],
-      "status": "active",
-      "doh_url": "https://113.142.83.132/dns-query",
-      "description": "Alibaba Cloud Public DNS resolver. Operated by Alibaba Cloud for mainland China, with domestic, Hong Kong and overseas access nodes. Homepage: https://alidns.com Warning: GFW filtering rules are applied by this resolver.",
-      "hostname": "113.142.83.132",
       "port": 443,
       "path": "/dns-query"
     },
@@ -2526,28 +2503,6 @@
       "port": 443
     },
     {
-      "id": "32f071fc7b20b07434377382e9a3ea1e",
-      "address": "2001:1b40:5000:a2::53",
-      "type": "IPv6",
-      "provider": "cs-london6",
-      "name": "cs-london6",
-      "sources": [
-        "dnscrypt"
-      ],
-      "categories": [
-        "Standard"
-      ],
-      "protocols": [
-        "DNS",
-        "DNSCrypt"
-      ],
-      "status": "active",
-      "dnscrypt": true,
-      "description": "CryptoStorm London, England resolver. IPv6 endpoint. Operated by CryptoStorm. https://cryptostorm.is/",
-      "hostname": "2.dnscrypt-cert.cryptostorm.is",
-      "port": 443
-    },
-    {
       "id": "0c8e2185b8a2d961eb0b18cc57e3d2ee",
       "address": "195.12.48.171",
       "type": "IPv4",
@@ -3684,50 +3639,6 @@
       "path": "/dns-query"
     },
     {
-      "id": "cf8834713e6086483e94b2cc8ef7b943",
-      "address": "175.45.182.179",
-      "type": "IPv4",
-      "provider": "dnscry.pt-adelaide-ipv4",
-      "name": "dnscry.pt-adelaide-ipv4",
-      "sources": [
-        "dnscrypt"
-      ],
-      "categories": [
-        "Standard"
-      ],
-      "protocols": [
-        "DNS",
-        "DNSCrypt"
-      ],
-      "status": "active",
-      "dnscrypt": true,
-      "description": "dnscry.pt Adelaide resolver. IPv4 endpoint. Operated by dnscry.pt. No query logs, no intentional filtering, blocking, redirecting or rewriting, DNSSEC validation. All dnscry.pt resolvers can also be used as Anonymized DNSCrypt relays. https://www.dnscry.pt",
-      "hostname": "2.dnscrypt-cert.dnscry.pt",
-      "port": 443
-    },
-    {
-      "id": "f9646b86b4ba816140e6d628eac6b40e",
-      "address": "2404:9400:68f1:100::53",
-      "type": "IPv6",
-      "provider": "dnscry.pt-adelaide-ipv6",
-      "name": "dnscry.pt-adelaide-ipv6",
-      "sources": [
-        "dnscrypt"
-      ],
-      "categories": [
-        "Standard"
-      ],
-      "protocols": [
-        "DNS",
-        "DNSCrypt"
-      ],
-      "status": "active",
-      "dnscrypt": true,
-      "description": "dnscry.pt Adelaide resolver. IPv6 endpoint. Operated by dnscry.pt. No query logs, no intentional filtering, blocking, redirecting or rewriting, DNSSEC validation. All dnscry.pt resolvers can also be used as Anonymized DNSCrypt relays. https://www.dnscry.pt",
-      "hostname": "2.dnscrypt-cert.dnscry.pt",
-      "port": 443
-    },
-    {
       "id": "e3b7b2d4d10356eea2c39a62c59cb260",
       "address": "23.129.180.195",
       "type": "IPv4",
@@ -4124,50 +4035,6 @@
       "port": 443
     },
     {
-      "id": "e1e72c8dd21371a62be91cadab1270ef",
-      "address": "193.42.246.108",
-      "type": "IPv4",
-      "provider": "dnscry.pt-berkeleysprings-ipv4",
-      "name": "dnscry.pt-berkeleysprings-ipv4",
-      "sources": [
-        "dnscrypt"
-      ],
-      "categories": [
-        "Standard"
-      ],
-      "protocols": [
-        "DNS",
-        "DNSCrypt"
-      ],
-      "status": "active",
-      "dnscrypt": true,
-      "description": "dnscry.pt Berkeley Springs resolver. IPv4 endpoint. Operated by dnscry.pt. No query logs, no intentional filtering, blocking, redirecting or rewriting, DNSSEC validation. All dnscry.pt resolvers can also be used as Anonymized DNSCrypt relays. https://www.dnscry.pt",
-      "hostname": "2.dnscrypt-cert.dnscry.pt",
-      "port": 443
-    },
-    {
-      "id": "7b078b296b6143e30dcfd1c49b4e4c9d",
-      "address": "2606:6680:37:1::c984:4ba3",
-      "type": "IPv6",
-      "provider": "dnscry.pt-berkeleysprings-ipv6",
-      "name": "dnscry.pt-berkeleysprings-ipv6",
-      "sources": [
-        "dnscrypt"
-      ],
-      "categories": [
-        "Standard"
-      ],
-      "protocols": [
-        "DNS",
-        "DNSCrypt"
-      ],
-      "status": "active",
-      "dnscrypt": true,
-      "description": "dnscry.pt Berkeley Springs resolver. IPv6 endpoint. Operated by dnscry.pt. No query logs, no intentional filtering, blocking, redirecting or rewriting, DNSSEC validation. All dnscry.pt resolvers can also be used as Anonymized DNSCrypt relays. https://www.dnscry.pt",
-      "hostname": "2.dnscrypt-cert.dnscry.pt",
-      "port": 443
-    },
-    {
       "id": "d05d3fb4dc3b54f9d58baeac21779e14",
       "address": "95.131.202.105",
       "type": "IPv4",
@@ -4252,50 +4119,6 @@
       "status": "active",
       "dnscrypt": true,
       "description": "dnscry.pt Bremen resolver. IPv6 endpoint. Operated by dnscry.pt. No query logs, no intentional filtering, blocking, redirecting or rewriting, DNSSEC validation. All dnscry.pt resolvers can also be used as Anonymized DNSCrypt relays. https://www.dnscry.pt",
-      "hostname": "2.dnscrypt-cert.dnscry.pt",
-      "port": 443
-    },
-    {
-      "id": "44b9ffa5ebe04add2f6f2ccc479b535f",
-      "address": "43.224.180.137",
-      "type": "IPv4",
-      "provider": "dnscry.pt-brisbane-ipv4",
-      "name": "dnscry.pt-brisbane-ipv4",
-      "sources": [
-        "dnscrypt"
-      ],
-      "categories": [
-        "Standard"
-      ],
-      "protocols": [
-        "DNS",
-        "DNSCrypt"
-      ],
-      "status": "active",
-      "dnscrypt": true,
-      "description": "dnscry.pt Brisbane resolver. IPv4 endpoint. Operated by dnscry.pt. No query logs, no intentional filtering, blocking, redirecting or rewriting, DNSSEC validation. All dnscry.pt resolvers can also be used as Anonymized DNSCrypt relays. https://www.dnscry.pt",
-      "hostname": "2.dnscrypt-cert.dnscry.pt",
-      "port": 443
-    },
-    {
-      "id": "c61ea8162926cc306e1c6dd3f78a98b0",
-      "address": "2404:9400:1:0:216:3eff:fef6:7194",
-      "type": "IPv6",
-      "provider": "dnscry.pt-brisbane-ipv6",
-      "name": "dnscry.pt-brisbane-ipv6",
-      "sources": [
-        "dnscrypt"
-      ],
-      "categories": [
-        "Standard"
-      ],
-      "protocols": [
-        "DNS",
-        "DNSCrypt"
-      ],
-      "status": "active",
-      "dnscrypt": true,
-      "description": "dnscry.pt Brisbane resolver. IPv6 endpoint. Operated by dnscry.pt. No query logs, no intentional filtering, blocking, redirecting or rewriting, DNSSEC validation. All dnscry.pt resolvers can also be used as Anonymized DNSCrypt relays. https://www.dnscry.pt",
       "hostname": "2.dnscrypt-cert.dnscry.pt",
       "port": 443
     },
@@ -4828,29 +4651,6 @@
       "port": 443
     },
     {
-      "id": "75ffbee532798f8246d08fc323b8ffab",
-      "address": "175.45.182.179",
-      "type": "IPv4",
-      "provider": "dnscry.pt-doh-adelaide-ipv4",
-      "name": "dnscry.pt-doh-adelaide-ipv4",
-      "sources": [
-        "dnscrypt"
-      ],
-      "categories": [
-        "Standard"
-      ],
-      "protocols": [
-        "DNS",
-        "DoH"
-      ],
-      "status": "active",
-      "doh_url": "https://adl01.dnscry.pt/dns-query",
-      "description": "dnscry.pt Adelaide DoH resolver. IPv4 endpoint. Operated by dnscry.pt. No query logs, no intentional filtering, blocking, redirecting or rewriting, DNSSEC validation. https://www.dnscry.pt",
-      "hostname": "adl01.dnscry.pt",
-      "port": 443,
-      "path": "/dns-query"
-    },
-    {
       "id": "ee29a195b4a9b074f9ec4e51a783fb6e",
       "address": "23.129.180.195",
       "type": "IPv4",
@@ -5058,29 +4858,6 @@
       "path": "/dns-query"
     },
     {
-      "id": "b3278960449b309471ef73016f69c648",
-      "address": "193.42.246.108",
-      "type": "IPv4",
-      "provider": "dnscry.pt-doh-berkeleysprings-ipv4",
-      "name": "dnscry.pt-doh-berkeleysprings-ipv4",
-      "sources": [
-        "dnscrypt"
-      ],
-      "categories": [
-        "Standard"
-      ],
-      "protocols": [
-        "DNS",
-        "DoH"
-      ],
-      "status": "active",
-      "doh_url": "https://bei01.dnscry.pt/dns-query",
-      "description": "dnscry.pt Berkeley Springs DoH resolver. IPv4 endpoint. Operated by dnscry.pt. No query logs, no intentional filtering, blocking, redirecting or rewriting, DNSSEC validation. https://www.dnscry.pt",
-      "hostname": "bei01.dnscry.pt",
-      "port": 443,
-      "path": "/dns-query"
-    },
-    {
       "id": "2e17e792763fbb9cd97e34d21c9fa22f",
       "address": "95.131.202.105",
       "type": "IPv4",
@@ -5123,29 +4900,6 @@
       "doh_url": "https://bre01.dnscry.pt/dns-query",
       "description": "dnscry.pt Bremen DoH resolver. IPv4 endpoint. Operated by dnscry.pt. No query logs, no intentional filtering, blocking, redirecting or rewriting, DNSSEC validation. https://www.dnscry.pt",
       "hostname": "bre01.dnscry.pt",
-      "port": 443,
-      "path": "/dns-query"
-    },
-    {
-      "id": "bb0d9d704ae6053f2d3a822826bf6dc1",
-      "address": "43.224.180.137",
-      "type": "IPv4",
-      "provider": "dnscry.pt-doh-brisbane-ipv4",
-      "name": "dnscry.pt-doh-brisbane-ipv4",
-      "sources": [
-        "dnscrypt"
-      ],
-      "categories": [
-        "Standard"
-      ],
-      "protocols": [
-        "DNS",
-        "DoH"
-      ],
-      "status": "active",
-      "doh_url": "https://bne01.dnscry.pt/dns-query",
-      "description": "dnscry.pt Brisbane DoH resolver. IPv4 endpoint. Operated by dnscry.pt. No query logs, no intentional filtering, blocking, redirecting or rewriting, DNSSEC validation. https://www.dnscry.pt",
-      "hostname": "bne01.dnscry.pt",
       "port": 443,
       "path": "/dns-query"
     },
@@ -5564,29 +5318,6 @@
       "path": "/dns-query"
     },
     {
-      "id": "d3513fb59b79d25851030ef7027e32c4",
-      "address": "147.189.140.136",
-      "type": "IPv4",
-      "provider": "dnscry.pt-doh-flint-ipv4",
-      "name": "dnscry.pt-doh-flint-ipv4",
-      "sources": [
-        "dnscrypt"
-      ],
-      "categories": [
-        "Standard"
-      ],
-      "protocols": [
-        "DNS",
-        "DoH"
-      ],
-      "status": "active",
-      "doh_url": "https://fnt01.dnscry.pt/dns-query",
-      "description": "dnscry.pt Flint DoH resolver. IPv4 endpoint. Operated by dnscry.pt. No query logs, no intentional filtering, blocking, redirecting or rewriting, DNSSEC validation. https://www.dnscry.pt",
-      "hostname": "fnt01.dnscry.pt",
-      "port": 443,
-      "path": "/dns-query"
-    },
-    {
       "id": "28ced65fce74982e50eb338cf58f5537",
       "address": "45.82.120.61",
       "type": "IPv4",
@@ -5652,52 +5383,6 @@
       "doh_url": "https://fet02.dnscry.pt/dns-query",
       "description": "dnscry.pt Fremont 02 DoH resolver. IPv4 endpoint. Operated by dnscry.pt. No query logs, no intentional filtering, blocking, redirecting or rewriting, DNSSEC validation. https://www.dnscry.pt",
       "hostname": "fet02.dnscry.pt",
-      "port": 443,
-      "path": "/dns-query"
-    },
-    {
-      "id": "433a39631fec72e798d6bc20f3c95064",
-      "address": "82.118.21.189",
-      "type": "IPv4",
-      "provider": "dnscry.pt-doh-gdansk-ipv4",
-      "name": "dnscry.pt-doh-gdansk-ipv4",
-      "sources": [
-        "dnscrypt"
-      ],
-      "categories": [
-        "Standard"
-      ],
-      "protocols": [
-        "DNS",
-        "DoH"
-      ],
-      "status": "active",
-      "doh_url": "https://gdn01.dnscry.pt/dns-query",
-      "description": "dnscry.pt Gdańsk DoH resolver. IPv4 endpoint. Operated by dnscry.pt. No query logs, no intentional filtering, blocking, redirecting or rewriting, DNSSEC validation. https://www.dnscry.pt",
-      "hostname": "gdn01.dnscry.pt",
-      "port": 443,
-      "path": "/dns-query"
-    },
-    {
-      "id": "adadcb4775ce3377f3aa0132dac16c62",
-      "address": "45.90.59.193",
-      "type": "IPv4",
-      "provider": "dnscry.pt-doh-geneva-ipv4",
-      "name": "dnscry.pt-doh-geneva-ipv4",
-      "sources": [
-        "dnscrypt"
-      ],
-      "categories": [
-        "Standard"
-      ],
-      "protocols": [
-        "DNS",
-        "DoH"
-      ],
-      "status": "active",
-      "doh_url": "https://gva01.dnscry.pt/dns-query",
-      "description": "dnscry.pt Geneva DoH resolver. IPv4 endpoint. Operated by dnscry.pt. No query logs, no intentional filtering, blocking, redirecting or rewriting, DNSSEC validation. https://www.dnscry.pt",
-      "hostname": "gva01.dnscry.pt",
       "port": 443,
       "path": "/dns-query"
     },
@@ -6484,29 +6169,6 @@
       "path": "/dns-query"
     },
     {
-      "id": "cb0dc95de3a92f673e7667029bbbdbfc",
-      "address": "82.118.16.121",
-      "type": "IPv4",
-      "provider": "dnscry.pt-doh-milan-ipv4",
-      "name": "dnscry.pt-doh-milan-ipv4",
-      "sources": [
-        "dnscrypt"
-      ],
-      "categories": [
-        "Standard"
-      ],
-      "protocols": [
-        "DNS",
-        "DoH"
-      ],
-      "status": "active",
-      "doh_url": "https://mil01.dnscry.pt/dns-query",
-      "description": "dnscry.pt Milan DoH resolver. IPv4 endpoint. Operated by dnscry.pt. No query logs, no intentional filtering, blocking, redirecting or rewriting, DNSSEC validation. https://www.dnscry.pt",
-      "hostname": "mil01.dnscry.pt",
-      "port": 443,
-      "path": "/dns-query"
-    },
-    {
       "id": "4ba1f8304af3b602dc7da1c753ee61a2",
       "address": "91.108.80.159",
       "type": "IPv4",
@@ -6783,29 +6445,6 @@
       "path": "/dns-query"
     },
     {
-      "id": "49c8b7c1380ad048509eb81f37191838",
-      "address": "203.29.240.249",
-      "type": "IPv4",
-      "provider": "dnscry.pt-doh-perth-ipv4",
-      "name": "dnscry.pt-doh-perth-ipv4",
-      "sources": [
-        "dnscrypt"
-      ],
-      "categories": [
-        "Standard"
-      ],
-      "protocols": [
-        "DNS",
-        "DoH"
-      ],
-      "status": "active",
-      "doh_url": "https://per01.dnscry.pt/dns-query",
-      "description": "dnscry.pt Perth DoH resolver. IPv4 endpoint. Operated by dnscry.pt. No query logs, no intentional filtering, blocking, redirecting or rewriting, DNSSEC validation. https://www.dnscry.pt",
-      "hostname": "per01.dnscry.pt",
-      "port": 443,
-      "path": "/dns-query"
-    },
-    {
       "id": "8a01ccd2b73b37d4d0d3ec2eadbd9313",
       "address": "173.249.205.198",
       "type": "IPv4",
@@ -6825,29 +6464,6 @@
       "doh_url": "https://phx01.dnscry.pt/dns-query",
       "description": "dnscry.pt Phoenix DoH resolver. IPv4 endpoint. Operated by dnscry.pt. No query logs, no intentional filtering, blocking, redirecting or rewriting, DNSSEC validation. https://www.dnscry.pt",
       "hostname": "phx01.dnscry.pt",
-      "port": 443,
-      "path": "/dns-query"
-    },
-    {
-      "id": "35af772262e8e66f0fa0b3d4348af570",
-      "address": "176.111.219.126",
-      "type": "IPv4",
-      "provider": "dnscry.pt-doh-portedwards-ipv4",
-      "name": "dnscry.pt-doh-portedwards-ipv4",
-      "sources": [
-        "dnscrypt"
-      ],
-      "categories": [
-        "Standard"
-      ],
-      "protocols": [
-        "DNS",
-        "DoH"
-      ],
-      "status": "active",
-      "doh_url": "https://ped01.dnscry.pt/dns-query",
-      "description": "dnscry.pt Port Edwards DoH resolver. IPv4 endpoint. Operated by dnscry.pt. No query logs, no intentional filtering, blocking, redirecting or rewriting, DNSSEC validation. https://www.dnscry.pt",
-      "hostname": "ped01.dnscry.pt",
       "port": 443,
       "path": "/dns-query"
     },
@@ -6921,29 +6537,6 @@
       "path": "/dns-query"
     },
     {
-      "id": "d9b488512686cc70103e13506be5047f",
-      "address": "195.123.212.200",
-      "type": "IPv4",
-      "provider": "dnscry.pt-doh-riga-ipv4",
-      "name": "dnscry.pt-doh-riga-ipv4",
-      "sources": [
-        "dnscrypt"
-      ],
-      "categories": [
-        "Standard"
-      ],
-      "protocols": [
-        "DNS",
-        "DoH"
-      ],
-      "status": "active",
-      "doh_url": "https://rix01.dnscry.pt/dns-query",
-      "description": "dnscry.pt Riga DoH resolver. IPv4 endpoint. Operated by dnscry.pt. No query logs, no intentional filtering, blocking, redirecting or rewriting, DNSSEC validation. https://www.dnscry.pt",
-      "hostname": "rix01.dnscry.pt",
-      "port": 443,
-      "path": "/dns-query"
-    },
-    {
       "id": "f9f562a6f677e64757233d6c0d607ece",
       "address": "103.114.162.65",
       "type": "IPv4",
@@ -6986,52 +6579,6 @@
       "doh_url": "https://trf01.dnscry.pt/dns-query",
       "description": "dnscry.pt Sandefjord DoH resolver. IPv4 endpoint. Operated by dnscry.pt. No query logs, no intentional filtering, blocking, redirecting or rewriting, DNSSEC validation. https://www.dnscry.pt",
       "hostname": "trf01.dnscry.pt",
-      "port": 443,
-      "path": "/dns-query"
-    },
-    {
-      "id": "dff2d1cba4551cd92f902c058ed82a02",
-      "address": "185.106.96.210",
-      "type": "IPv4",
-      "provider": "dnscry.pt-doh-sanjose-ipv4",
-      "name": "dnscry.pt-doh-sanjose-ipv4",
-      "sources": [
-        "dnscrypt"
-      ],
-      "categories": [
-        "Standard"
-      ],
-      "protocols": [
-        "DNS",
-        "DoH"
-      ],
-      "status": "active",
-      "doh_url": "https://sjc02.dnscry.pt/dns-query",
-      "description": "dnscry.pt San Jose DoH resolver. IPv4 endpoint. Operated by dnscry.pt. No query logs, no intentional filtering, blocking, redirecting or rewriting, DNSSEC validation. https://www.dnscry.pt",
-      "hostname": "sjc02.dnscry.pt",
-      "port": 443,
-      "path": "/dns-query"
-    },
-    {
-      "id": "13fbe4ed90a91771951e7db97e7554aa",
-      "address": "176.111.223.167",
-      "type": "IPv4",
-      "provider": "dnscry.pt-doh-santaclara-ipv4",
-      "name": "dnscry.pt-doh-santaclara-ipv4",
-      "sources": [
-        "dnscrypt"
-      ],
-      "categories": [
-        "Standard"
-      ],
-      "protocols": [
-        "DNS",
-        "DoH"
-      ],
-      "status": "active",
-      "doh_url": "https://sjc01.dnscry.pt/dns-query",
-      "description": "dnscry.pt Santa Clara DoH resolver. IPv4 endpoint. Operated by dnscry.pt. No query logs, no intentional filtering, blocking, redirecting or rewriting, DNSSEC validation. https://www.dnscry.pt",
-      "hostname": "sjc01.dnscry.pt",
       "port": 443,
       "path": "/dns-query"
     },
@@ -7174,29 +6721,6 @@
       "path": "/dns-query"
     },
     {
-      "id": "e4a07acb1475b638947469eaaf81c043",
-      "address": "104.36.86.181",
-      "type": "IPv4",
-      "provider": "dnscry.pt-doh-spokane-ipv4",
-      "name": "dnscry.pt-doh-spokane-ipv4",
-      "sources": [
-        "dnscrypt"
-      ],
-      "categories": [
-        "Standard"
-      ],
-      "protocols": [
-        "DNS",
-        "DoH"
-      ],
-      "status": "active",
-      "doh_url": "https://geg01.dnscry.pt/dns-query",
-      "description": "dnscry.pt Spokane DoH resolver. IPv4 endpoint. Operated by dnscry.pt. No query logs, no intentional filtering, blocking, redirecting or rewriting, DNSSEC validation. https://www.dnscry.pt",
-      "hostname": "geg01.dnscry.pt",
-      "port": 443,
-      "path": "/dns-query"
-    },
-    {
       "id": "00d231df563c372dffb4f4cb95daaa30",
       "address": "195.72.60.66",
       "type": "IPv4",
@@ -7266,29 +6790,6 @@
       "path": "/dns-query"
     },
     {
-      "id": "46ea8e05e73612094dbb1ccb31e996d0",
-      "address": "103.131.189.191",
-      "type": "IPv4",
-      "provider": "dnscry.pt-doh-taipeh-ipv4",
-      "name": "dnscry.pt-doh-taipeh-ipv4",
-      "sources": [
-        "dnscrypt"
-      ],
-      "categories": [
-        "Standard"
-      ],
-      "protocols": [
-        "DNS",
-        "DoH"
-      ],
-      "status": "active",
-      "doh_url": "https://tpe01.dnscry.pt/dns-query",
-      "description": "dnscry.pt Taipeh DoH resolver. IPv4 endpoint. Operated by dnscry.pt. No query logs, no intentional filtering, blocking, redirecting or rewriting, DNSSEC validation. https://www.dnscry.pt",
-      "hostname": "tpe01.dnscry.pt",
-      "port": 443,
-      "path": "/dns-query"
-    },
-    {
       "id": "43a52044fd364704a4b4b844ecb593b6",
       "address": "185.194.53.22",
       "type": "IPv4",
@@ -7331,75 +6832,6 @@
       "doh_url": "https://tpa01.dnscry.pt/dns-query",
       "description": "dnscry.pt Tampa DoH resolver. IPv4 endpoint. Operated by dnscry.pt. No query logs, no intentional filtering, blocking, redirecting or rewriting, DNSSEC validation. https://www.dnscry.pt",
       "hostname": "tpa01.dnscry.pt",
-      "port": 443,
-      "path": "/dns-query"
-    },
-    {
-      "id": "3f45162e9ba3768afcb235aad1ab424b",
-      "address": "63.133.223.138",
-      "type": "IPv4",
-      "provider": "dnscry.pt-doh-taos-ipv4",
-      "name": "dnscry.pt-doh-taos-ipv4",
-      "sources": [
-        "dnscrypt"
-      ],
-      "categories": [
-        "Standard"
-      ],
-      "protocols": [
-        "DNS",
-        "DoH"
-      ],
-      "status": "active",
-      "doh_url": "https://tsm01.dnscry.pt/dns-query",
-      "description": "dnscry.pt Taos DoH resolver. IPv4 endpoint. Operated by dnscry.pt. No query logs, no intentional filtering, blocking, redirecting or rewriting, DNSSEC validation. https://www.dnscry.pt",
-      "hostname": "tsm01.dnscry.pt",
-      "port": 443,
-      "path": "/dns-query"
-    },
-    {
-      "id": "1742c488d8919c3bc3ca8c3d58ab2e73",
-      "address": "194.135.119.158",
-      "type": "IPv4",
-      "provider": "dnscry.pt-doh-tbilisi-ipv4",
-      "name": "dnscry.pt-doh-tbilisi-ipv4",
-      "sources": [
-        "dnscrypt"
-      ],
-      "categories": [
-        "Standard"
-      ],
-      "protocols": [
-        "DNS",
-        "DoH"
-      ],
-      "status": "active",
-      "doh_url": "https://tbs01.dnscry.pt/dns-query",
-      "description": "dnscry.pt Tbilisi DoH resolver. IPv4 endpoint. Operated by dnscry.pt. No query logs, no intentional filtering, blocking, redirecting or rewriting, DNSSEC validation. https://www.dnscry.pt",
-      "hostname": "tbs01.dnscry.pt",
-      "port": 443,
-      "path": "/dns-query"
-    },
-    {
-      "id": "3aa6ca582ef1a5091ad353a87991d64e",
-      "address": "85.90.197.7",
-      "type": "IPv4",
-      "provider": "dnscry.pt-doh-thessaloniki-ipv4",
-      "name": "dnscry.pt-doh-thessaloniki-ipv4",
-      "sources": [
-        "dnscrypt"
-      ],
-      "categories": [
-        "Standard"
-      ],
-      "protocols": [
-        "DNS",
-        "DoH"
-      ],
-      "status": "active",
-      "doh_url": "https://skg01.dnscry.pt/dns-query",
-      "description": "dnscry.pt Thessaloniki DoH resolver. IPv4 endpoint. Operated by dnscry.pt. No query logs, no intentional filtering, blocking, redirecting or rewriting, DNSSEC validation. https://www.dnscry.pt",
-      "hostname": "skg01.dnscry.pt",
       "port": 443,
       "path": "/dns-query"
     },
@@ -7967,50 +7399,6 @@
       "port": 443
     },
     {
-      "id": "f7ddc2fee233cb7f49428f5f7929dd7e",
-      "address": "147.189.140.136",
-      "type": "IPv4",
-      "provider": "dnscry.pt-flint-ipv4",
-      "name": "dnscry.pt-flint-ipv4",
-      "sources": [
-        "dnscrypt"
-      ],
-      "categories": [
-        "Standard"
-      ],
-      "protocols": [
-        "DNS",
-        "DNSCrypt"
-      ],
-      "status": "active",
-      "dnscrypt": true,
-      "description": "dnscry.pt Flint resolver. IPv4 endpoint. Operated by dnscry.pt. No query logs, no intentional filtering, blocking, redirecting or rewriting, DNSSEC validation. All dnscry.pt resolvers can also be used as Anonymized DNSCrypt relays. https://www.dnscry.pt",
-      "hostname": "2.dnscrypt-cert.dnscry.pt",
-      "port": 443
-    },
-    {
-      "id": "757d61aff9a346a5e7c74cf87436b7cb",
-      "address": "2606:6680:29:1::5859:a37b",
-      "type": "IPv6",
-      "provider": "dnscry.pt-flint-ipv6",
-      "name": "dnscry.pt-flint-ipv6",
-      "sources": [
-        "dnscrypt"
-      ],
-      "categories": [
-        "Standard"
-      ],
-      "protocols": [
-        "DNS",
-        "DNSCrypt"
-      ],
-      "status": "active",
-      "dnscrypt": true,
-      "description": "dnscry.pt Flint resolver. IPv6 endpoint. Operated by dnscry.pt. No query logs, no intentional filtering, blocking, redirecting or rewriting, DNSSEC validation. All dnscry.pt resolvers can also be used as Anonymized DNSCrypt relays. https://www.dnscry.pt",
-      "hostname": "2.dnscrypt-cert.dnscry.pt",
-      "port": 443
-    },
-    {
       "id": "ef24b61897486a43edfa34c6ae36d0cf",
       "address": "45.82.120.61",
       "type": "IPv4",
@@ -8139,94 +7527,6 @@
       "status": "active",
       "dnscrypt": true,
       "description": "dnscry.pt Fremont 02 resolver. IPv6 endpoint. Operated by dnscry.pt. No query logs, no intentional filtering, blocking, redirecting or rewriting, DNSSEC validation. All dnscry.pt resolvers can also be used as Anonymized DNSCrypt relays. https://www.dnscry.pt",
-      "hostname": "2.dnscrypt-cert.dnscry.pt",
-      "port": 443
-    },
-    {
-      "id": "f5806aeffe9cc2577cac9676a4a3880a",
-      "address": "82.118.21.189",
-      "type": "IPv4",
-      "provider": "dnscry.pt-gdansk-ipv4",
-      "name": "dnscry.pt-gdansk-ipv4",
-      "sources": [
-        "dnscrypt"
-      ],
-      "categories": [
-        "Standard"
-      ],
-      "protocols": [
-        "DNS",
-        "DNSCrypt"
-      ],
-      "status": "active",
-      "dnscrypt": true,
-      "description": "dnscry.pt Gdańsk resolver. IPv4 endpoint. Operated by dnscry.pt. No query logs, no intentional filtering, blocking, redirecting or rewriting, DNSSEC validation. All dnscry.pt resolvers can also be used as Anonymized DNSCrypt relays. https://www.dnscry.pt",
-      "hostname": "2.dnscrypt-cert.dnscry.pt",
-      "port": 443
-    },
-    {
-      "id": "3a8b48909a16af07b7303a419168c4dd",
-      "address": "2a05:9404::899",
-      "type": "IPv6",
-      "provider": "dnscry.pt-gdansk-ipv6",
-      "name": "dnscry.pt-gdansk-ipv6",
-      "sources": [
-        "dnscrypt"
-      ],
-      "categories": [
-        "Standard"
-      ],
-      "protocols": [
-        "DNS",
-        "DNSCrypt"
-      ],
-      "status": "active",
-      "dnscrypt": true,
-      "description": "dnscry.pt Gdańsk resolver. IPv6 endpoint. Operated by dnscry.pt. No query logs, no intentional filtering, blocking, redirecting or rewriting, DNSSEC validation. All dnscry.pt resolvers can also be used as Anonymized DNSCrypt relays. https://www.dnscry.pt",
-      "hostname": "2.dnscrypt-cert.dnscry.pt",
-      "port": 443
-    },
-    {
-      "id": "ffba8b749770f309b79abc67aaa606d1",
-      "address": "45.90.59.193",
-      "type": "IPv4",
-      "provider": "dnscry.pt-geneva-ipv4",
-      "name": "dnscry.pt-geneva-ipv4",
-      "sources": [
-        "dnscrypt"
-      ],
-      "categories": [
-        "Standard"
-      ],
-      "protocols": [
-        "DNS",
-        "DNSCrypt"
-      ],
-      "status": "active",
-      "dnscrypt": true,
-      "description": "dnscry.pt Geneva resolver. IPv4 endpoint. Operated by dnscry.pt. No query logs, no intentional filtering, blocking, redirecting or rewriting, DNSSEC validation. All dnscry.pt resolvers can also be used as Anonymized DNSCrypt relays. https://www.dnscry.pt",
-      "hostname": "2.dnscrypt-cert.dnscry.pt",
-      "port": 443
-    },
-    {
-      "id": "06df94aa1a3d6256d2d59a44eb8bd926",
-      "address": "2a05:9406::ae1",
-      "type": "IPv6",
-      "provider": "dnscry.pt-geneva-ipv6",
-      "name": "dnscry.pt-geneva-ipv6",
-      "sources": [
-        "dnscrypt"
-      ],
-      "categories": [
-        "Standard"
-      ],
-      "protocols": [
-        "DNS",
-        "DNSCrypt"
-      ],
-      "status": "active",
-      "dnscrypt": true,
-      "description": "dnscry.pt Geneva resolver. IPv6 endpoint. Operated by dnscry.pt. No query logs, no intentional filtering, blocking, redirecting or rewriting, DNSSEC validation. All dnscry.pt resolvers can also be used as Anonymized DNSCrypt relays. https://www.dnscry.pt",
       "hostname": "2.dnscrypt-cert.dnscry.pt",
       "port": 443
     },
@@ -8447,28 +7747,6 @@
       "status": "active",
       "dnscrypt": true,
       "description": "dnscry.pt Helsinki resolver. IPv6 endpoint. Operated by dnscry.pt. No query logs, no intentional filtering, blocking, redirecting or rewriting, DNSSEC validation. All dnscry.pt resolvers can also be used as Anonymized DNSCrypt relays. https://www.dnscry.pt",
-      "hostname": "2.dnscrypt-cert.dnscry.pt",
-      "port": 443
-    },
-    {
-      "id": "a35059aceac27f8bb2bffd8c1fb14de3",
-      "address": "165.99.131.95",
-      "type": "IPv4",
-      "provider": "dnscry.pt-hochiminhcity-ipv4",
-      "name": "dnscry.pt-hochiminhcity-ipv4",
-      "sources": [
-        "dnscrypt"
-      ],
-      "categories": [
-        "Standard"
-      ],
-      "protocols": [
-        "DNS",
-        "DNSCrypt"
-      ],
-      "status": "active",
-      "dnscrypt": true,
-      "description": "dnscry.pt Ho Chi Minh City resolver. IPv4 endpoint. Operated by dnscry.pt. No query logs, no intentional filtering, blocking, redirecting or rewriting, DNSSEC validation. All dnscry.pt resolvers can also be used as Anonymized DNSCrypt relays. https://www.dnscry.pt",
       "hostname": "2.dnscrypt-cert.dnscry.pt",
       "port": 443
     },
@@ -9661,50 +8939,6 @@
       "port": 443
     },
     {
-      "id": "d6efaad0b19bba39b3621f34cdecc016",
-      "address": "82.118.16.121",
-      "type": "IPv4",
-      "provider": "dnscry.pt-milan-ipv4",
-      "name": "dnscry.pt-milan-ipv4",
-      "sources": [
-        "dnscrypt"
-      ],
-      "categories": [
-        "Standard"
-      ],
-      "protocols": [
-        "DNS",
-        "DNSCrypt"
-      ],
-      "status": "active",
-      "dnscrypt": true,
-      "description": "dnscry.pt Milan resolver. IPv4 endpoint. Operated by dnscry.pt. No query logs, no intentional filtering, blocking, redirecting or rewriting, DNSSEC validation. All dnscry.pt resolvers can also be used as Anonymized DNSCrypt relays. https://www.dnscry.pt",
-      "hostname": "2.dnscrypt-cert.dnscry.pt",
-      "port": 443
-    },
-    {
-      "id": "6172872e05b2c106e560d1ccf8d8b835",
-      "address": "2a02:27ae:8000::2a1",
-      "type": "IPv6",
-      "provider": "dnscry.pt-milan-ipv6",
-      "name": "dnscry.pt-milan-ipv6",
-      "sources": [
-        "dnscrypt"
-      ],
-      "categories": [
-        "Standard"
-      ],
-      "protocols": [
-        "DNS",
-        "DNSCrypt"
-      ],
-      "status": "active",
-      "dnscrypt": true,
-      "description": "dnscry.pt Milan resolver. IPv6 endpoint. Operated by dnscry.pt. No query logs, no intentional filtering, blocking, redirecting or rewriting, DNSSEC validation. All dnscry.pt resolvers can also be used as Anonymized DNSCrypt relays. https://www.dnscry.pt",
-      "hostname": "2.dnscrypt-cert.dnscry.pt",
-      "port": 443
-    },
-    {
       "id": "633f6a078a990f1fb608ea65f76436c7",
       "address": "91.108.80.159",
       "type": "IPv4",
@@ -10233,50 +9467,6 @@
       "port": 443
     },
     {
-      "id": "27f3b69f2c683397740a5e8400c785da",
-      "address": "203.29.240.249",
-      "type": "IPv4",
-      "provider": "dnscry.pt-perth-ipv4",
-      "name": "dnscry.pt-perth-ipv4",
-      "sources": [
-        "dnscrypt"
-      ],
-      "categories": [
-        "Standard"
-      ],
-      "protocols": [
-        "DNS",
-        "DNSCrypt"
-      ],
-      "status": "active",
-      "dnscrypt": true,
-      "description": "dnscry.pt Perth resolver. IPv4 endpoint. Operated by dnscry.pt. No query logs, no intentional filtering, blocking, redirecting or rewriting, DNSSEC validation. All dnscry.pt resolvers can also be used as Anonymized DNSCrypt relays. https://www.dnscry.pt",
-      "hostname": "2.dnscrypt-cert.dnscry.pt",
-      "port": 443
-    },
-    {
-      "id": "8fe3234c679e8e24eda1d495a594e4f1",
-      "address": "2404:9400:4:0:216:3eff:fee6:a762",
-      "type": "IPv6",
-      "provider": "dnscry.pt-perth-ipv6",
-      "name": "dnscry.pt-perth-ipv6",
-      "sources": [
-        "dnscrypt"
-      ],
-      "categories": [
-        "Standard"
-      ],
-      "protocols": [
-        "DNS",
-        "DNSCrypt"
-      ],
-      "status": "active",
-      "dnscrypt": true,
-      "description": "dnscry.pt Perth resolver. IPv6 endpoint. Operated by dnscry.pt. No query logs, no intentional filtering, blocking, redirecting or rewriting, DNSSEC validation. All dnscry.pt resolvers can also be used as Anonymized DNSCrypt relays. https://www.dnscry.pt",
-      "hostname": "2.dnscrypt-cert.dnscry.pt",
-      "port": 443
-    },
-    {
       "id": "bbb79f3075b916d71e8a50b3f0a96cd5",
       "address": "173.249.205.198",
       "type": "IPv4",
@@ -10317,50 +9507,6 @@
       "status": "active",
       "dnscrypt": true,
       "description": "dnscry.pt Phoenix resolver. IPv6 endpoint. Operated by dnscry.pt. No query logs, no intentional filtering, blocking, redirecting or rewriting, DNSSEC validation. All dnscry.pt resolvers can also be used as Anonymized DNSCrypt relays. https://www.dnscry.pt",
-      "hostname": "2.dnscrypt-cert.dnscry.pt",
-      "port": 443
-    },
-    {
-      "id": "505c03dcfc1db4de4b93338a751bff4e",
-      "address": "176.111.219.126",
-      "type": "IPv4",
-      "provider": "dnscry.pt-portedwards-ipv4",
-      "name": "dnscry.pt-portedwards-ipv4",
-      "sources": [
-        "dnscrypt"
-      ],
-      "categories": [
-        "Standard"
-      ],
-      "protocols": [
-        "DNS",
-        "DNSCrypt"
-      ],
-      "status": "active",
-      "dnscrypt": true,
-      "description": "dnscry.pt Port Edwards resolver. IPv4 endpoint. Operated by dnscry.pt. No query logs, no intentional filtering, blocking, redirecting or rewriting, DNSSEC validation. All dnscry.pt resolvers can also be used as Anonymized DNSCrypt relays. https://www.dnscry.pt",
-      "hostname": "2.dnscrypt-cert.dnscry.pt",
-      "port": 443
-    },
-    {
-      "id": "dd11a2b83ae837c4ebaa1b1e81f90dfb",
-      "address": "2001:470:1f11:2bb::b23",
-      "type": "IPv6",
-      "provider": "dnscry.pt-portedwards-ipv6",
-      "name": "dnscry.pt-portedwards-ipv6",
-      "sources": [
-        "dnscrypt"
-      ],
-      "categories": [
-        "Standard"
-      ],
-      "protocols": [
-        "DNS",
-        "DNSCrypt"
-      ],
-      "status": "active",
-      "dnscrypt": true,
-      "description": "dnscry.pt Port Edwards resolver. IPv6 endpoint. Operated by dnscry.pt. No query logs, no intentional filtering, blocking, redirecting or rewriting, DNSSEC validation. All dnscry.pt resolvers can also be used as Anonymized DNSCrypt relays. https://www.dnscry.pt",
       "hostname": "2.dnscrypt-cert.dnscry.pt",
       "port": 443
     },
@@ -10497,50 +9643,6 @@
       "port": 443
     },
     {
-      "id": "19fa3c7567d570029e5768c13b4c27f1",
-      "address": "195.123.212.200",
-      "type": "IPv4",
-      "provider": "dnscry.pt-riga-ipv4",
-      "name": "dnscry.pt-riga-ipv4",
-      "sources": [
-        "dnscrypt"
-      ],
-      "categories": [
-        "Standard"
-      ],
-      "protocols": [
-        "DNS",
-        "DNSCrypt"
-      ],
-      "status": "active",
-      "dnscrypt": true,
-      "description": "dnscry.pt Riga resolver. IPv4 endpoint. Operated by dnscry.pt. No query logs, no intentional filtering, blocking, redirecting or rewriting, DNSSEC validation. All dnscry.pt resolvers can also be used as Anonymized DNSCrypt relays. https://www.dnscry.pt",
-      "hostname": "2.dnscrypt-cert.dnscry.pt",
-      "port": 443
-    },
-    {
-      "id": "45740d17b4038a2dc72bd5d7e5a74ec5",
-      "address": "2a02:27ac::1249",
-      "type": "IPv6",
-      "provider": "dnscry.pt-riga-ipv6",
-      "name": "dnscry.pt-riga-ipv6",
-      "sources": [
-        "dnscrypt"
-      ],
-      "categories": [
-        "Standard"
-      ],
-      "protocols": [
-        "DNS",
-        "DNSCrypt"
-      ],
-      "status": "active",
-      "dnscrypt": true,
-      "description": "dnscry.pt Riga resolver. IPv6 endpoint. Operated by dnscry.pt. No query logs, no intentional filtering, blocking, redirecting or rewriting, DNSSEC validation. All dnscry.pt resolvers can also be used as Anonymized DNSCrypt relays. https://www.dnscry.pt",
-      "hostname": "2.dnscrypt-cert.dnscry.pt",
-      "port": 443
-    },
-    {
       "id": "51f0093a625f4ed0ed79b5e35f05113d",
       "address": "103.114.162.65",
       "type": "IPv4",
@@ -10625,94 +9727,6 @@
       "status": "active",
       "dnscrypt": true,
       "description": "dnscry.pt Sandefjord resolver. IPv6 endpoint. Operated by dnscry.pt. No query logs, no intentional filtering, blocking, redirecting or rewriting, DNSSEC validation. All dnscry.pt resolvers can also be used as Anonymized DNSCrypt relays. https://www.dnscry.pt",
-      "hostname": "2.dnscrypt-cert.dnscry.pt",
-      "port": 443
-    },
-    {
-      "id": "d49619c185793b106ce6fbdafebf6105",
-      "address": "185.106.96.210",
-      "type": "IPv4",
-      "provider": "dnscry.pt-sanjose-ipv4",
-      "name": "dnscry.pt-sanjose-ipv4",
-      "sources": [
-        "dnscrypt"
-      ],
-      "categories": [
-        "Standard"
-      ],
-      "protocols": [
-        "DNS",
-        "DNSCrypt"
-      ],
-      "status": "active",
-      "dnscrypt": true,
-      "description": "dnscry.pt San Jose resolver. IPv4 endpoint. Operated by dnscry.pt. No query logs, no intentional filtering, blocking, redirecting or rewriting, DNSSEC validation. All dnscry.pt resolvers can also be used as Anonymized DNSCrypt relays. https://www.dnscry.pt",
-      "hostname": "2.dnscrypt-cert.dnscry.pt",
-      "port": 443
-    },
-    {
-      "id": "fdeee2a293c68fd44ab3eb86935a210e",
-      "address": "2607:f358:1a:e::8aa2:9333",
-      "type": "IPv6",
-      "provider": "dnscry.pt-sanjose-ipv6",
-      "name": "dnscry.pt-sanjose-ipv6",
-      "sources": [
-        "dnscrypt"
-      ],
-      "categories": [
-        "Standard"
-      ],
-      "protocols": [
-        "DNS",
-        "DNSCrypt"
-      ],
-      "status": "active",
-      "dnscrypt": true,
-      "description": "dnscry.pt San Jose resolver. IPv6 endpoint. Operated by dnscry.pt. No query logs, no intentional filtering, blocking, redirecting or rewriting, DNSSEC validation. All dnscry.pt resolvers can also be used as Anonymized DNSCrypt relays. https://www.dnscry.pt",
-      "hostname": "2.dnscrypt-cert.dnscry.pt",
-      "port": 443
-    },
-    {
-      "id": "d002bb54fc63ccb8e0fab1d09ca8f23c",
-      "address": "176.111.223.167",
-      "type": "IPv4",
-      "provider": "dnscry.pt-santaclara-ipv4",
-      "name": "dnscry.pt-santaclara-ipv4",
-      "sources": [
-        "dnscrypt"
-      ],
-      "categories": [
-        "Standard"
-      ],
-      "protocols": [
-        "DNS",
-        "DNSCrypt"
-      ],
-      "status": "active",
-      "dnscrypt": true,
-      "description": "dnscry.pt Santa Clara resolver. IPv4 endpoint. Operated by dnscry.pt. No query logs, no intentional filtering, blocking, redirecting or rewriting, DNSSEC validation. All dnscry.pt resolvers can also be used as Anonymized DNSCrypt relays. https://www.dnscry.pt",
-      "hostname": "2.dnscrypt-cert.dnscry.pt",
-      "port": 443
-    },
-    {
-      "id": "f1877f10521007b167910c07f79b80d6",
-      "address": "2606:6680:35:1::506d:8ce2",
-      "type": "IPv6",
-      "provider": "dnscry.pt-santaclara-ipv6",
-      "name": "dnscry.pt-santaclara-ipv6",
-      "sources": [
-        "dnscrypt"
-      ],
-      "categories": [
-        "Standard"
-      ],
-      "protocols": [
-        "DNS",
-        "DNSCrypt"
-      ],
-      "status": "active",
-      "dnscrypt": true,
-      "description": "dnscry.pt Santa Clara resolver. IPv6 endpoint. Operated by dnscry.pt. No query logs, no intentional filtering, blocking, redirecting or rewriting, DNSSEC validation. All dnscry.pt resolvers can also be used as Anonymized DNSCrypt relays. https://www.dnscry.pt",
       "hostname": "2.dnscrypt-cert.dnscry.pt",
       "port": 443
     },
@@ -10981,50 +9995,6 @@
       "port": 443
     },
     {
-      "id": "984f7b6875983bf0a254a7b189fa60e6",
-      "address": "104.36.86.181",
-      "type": "IPv4",
-      "provider": "dnscry.pt-spokane-ipv4",
-      "name": "dnscry.pt-spokane-ipv4",
-      "sources": [
-        "dnscrypt"
-      ],
-      "categories": [
-        "Standard"
-      ],
-      "protocols": [
-        "DNS",
-        "DNSCrypt"
-      ],
-      "status": "active",
-      "dnscrypt": true,
-      "description": "dnscry.pt Spokane resolver. IPv4 endpoint. Operated by dnscry.pt. No query logs, no intentional filtering, blocking, redirecting or rewriting, DNSSEC validation. All dnscry.pt resolvers can also be used as Anonymized DNSCrypt relays. https://www.dnscry.pt",
-      "hostname": "2.dnscrypt-cert.dnscry.pt",
-      "port": 443
-    },
-    {
-      "id": "cf6ea3af46d9ea94c5596991a63c4ba8",
-      "address": "2606:a8c0:3:202::a",
-      "type": "IPv6",
-      "provider": "dnscry.pt-spokane-ipv6",
-      "name": "dnscry.pt-spokane-ipv6",
-      "sources": [
-        "dnscrypt"
-      ],
-      "categories": [
-        "Standard"
-      ],
-      "protocols": [
-        "DNS",
-        "DNSCrypt"
-      ],
-      "status": "active",
-      "dnscrypt": true,
-      "description": "dnscry.pt Spokane resolver. IPv6 endpoint. Operated by dnscry.pt. No query logs, no intentional filtering, blocking, redirecting or rewriting, DNSSEC validation. All dnscry.pt resolvers can also be used as Anonymized DNSCrypt relays. https://www.dnscry.pt",
-      "hostname": "2.dnscrypt-cert.dnscry.pt",
-      "port": 443
-    },
-    {
       "id": "69f52ab31c052dc46f63de6b960aa49b",
       "address": "195.72.60.66",
       "type": "IPv4",
@@ -11157,50 +10127,6 @@
       "port": 443
     },
     {
-      "id": "c0129599b85944fef3adaf8dbd862a78",
-      "address": "103.131.189.191",
-      "type": "IPv4",
-      "provider": "dnscry.pt-taipeh-ipv4",
-      "name": "dnscry.pt-taipeh-ipv4",
-      "sources": [
-        "dnscrypt"
-      ],
-      "categories": [
-        "Standard"
-      ],
-      "protocols": [
-        "DNS",
-        "DNSCrypt"
-      ],
-      "status": "active",
-      "dnscrypt": true,
-      "description": "dnscry.pt Taipeh resolver. IPv4 endpoint. Operated by dnscry.pt. No query logs, no intentional filtering, blocking, redirecting or rewriting, DNSSEC validation. All dnscry.pt resolvers can also be used as Anonymized DNSCrypt relays. https://www.dnscry.pt",
-      "hostname": "2.dnscrypt-cert.dnscry.pt",
-      "port": 443
-    },
-    {
-      "id": "71bd9ee96daa4f21db9ec73148fd65f8",
-      "address": "2403:cfc0:1004::b5b:47ff",
-      "type": "IPv6",
-      "provider": "dnscry.pt-taipeh-ipv6",
-      "name": "dnscry.pt-taipeh-ipv6",
-      "sources": [
-        "dnscrypt"
-      ],
-      "categories": [
-        "Standard"
-      ],
-      "protocols": [
-        "DNS",
-        "DNSCrypt"
-      ],
-      "status": "active",
-      "dnscrypt": true,
-      "description": "dnscry.pt Taipeh resolver. IPv6 endpoint. Operated by dnscry.pt. No query logs, no intentional filtering, blocking, redirecting or rewriting, DNSSEC validation. All dnscry.pt resolvers can also be used as Anonymized DNSCrypt relays. https://www.dnscry.pt",
-      "hostname": "2.dnscrypt-cert.dnscry.pt",
-      "port": 443
-    },
-    {
       "id": "92c5fc747afc841291a48ee257b73a18",
       "address": "185.194.53.22",
       "type": "IPv4",
@@ -11285,138 +10211,6 @@
       "status": "active",
       "dnscrypt": true,
       "description": "dnscry.pt Tampa resolver. IPv6 endpoint. Operated by dnscry.pt. No query logs, no intentional filtering, blocking, redirecting or rewriting, DNSSEC validation. All dnscry.pt resolvers can also be used as Anonymized DNSCrypt relays. https://www.dnscry.pt",
-      "hostname": "2.dnscrypt-cert.dnscry.pt",
-      "port": 443
-    },
-    {
-      "id": "c51b9a0c728ac02883dcc519179b1f54",
-      "address": "63.133.223.138",
-      "type": "IPv4",
-      "provider": "dnscry.pt-taos-ipv4",
-      "name": "dnscry.pt-taos-ipv4",
-      "sources": [
-        "dnscrypt"
-      ],
-      "categories": [
-        "Standard"
-      ],
-      "protocols": [
-        "DNS",
-        "DNSCrypt"
-      ],
-      "status": "active",
-      "dnscrypt": true,
-      "description": "dnscry.pt Taos resolver. IPv4 endpoint. Operated by dnscry.pt. No query logs, no intentional filtering, blocking, redirecting or rewriting, DNSSEC validation. All dnscry.pt resolvers can also be used as Anonymized DNSCrypt relays. https://www.dnscry.pt",
-      "hostname": "2.dnscrypt-cert.dnscry.pt",
-      "port": 443
-    },
-    {
-      "id": "09f05494cc5f2f351902fb9009f8fe58",
-      "address": "2606:6680:53:1::846a:bd79",
-      "type": "IPv6",
-      "provider": "dnscry.pt-taos-ipv6",
-      "name": "dnscry.pt-taos-ipv6",
-      "sources": [
-        "dnscrypt"
-      ],
-      "categories": [
-        "Standard"
-      ],
-      "protocols": [
-        "DNS",
-        "DNSCrypt"
-      ],
-      "status": "active",
-      "dnscrypt": true,
-      "description": "dnscry.pt Taos resolver. IPv6 endpoint. Operated by dnscry.pt. No query logs, no intentional filtering, blocking, redirecting or rewriting, DNSSEC validation. All dnscry.pt resolvers can also be used as Anonymized DNSCrypt relays. https://www.dnscry.pt",
-      "hostname": "2.dnscrypt-cert.dnscry.pt",
-      "port": 443
-    },
-    {
-      "id": "c12c7647726f071312ce4881b31138cd",
-      "address": "194.135.119.158",
-      "type": "IPv4",
-      "provider": "dnscry.pt-tbilisi-ipv4",
-      "name": "dnscry.pt-tbilisi-ipv4",
-      "sources": [
-        "dnscrypt"
-      ],
-      "categories": [
-        "Standard"
-      ],
-      "protocols": [
-        "DNS",
-        "DNSCrypt"
-      ],
-      "status": "active",
-      "dnscrypt": true,
-      "description": "dnscry.pt Tbilisi resolver. IPv4 endpoint. Operated by dnscry.pt. No query logs, no intentional filtering, blocking, redirecting or rewriting, DNSSEC validation. All dnscry.pt resolvers can also be used as Anonymized DNSCrypt relays. https://www.dnscry.pt",
-      "hostname": "2.dnscrypt-cert.dnscry.pt",
-      "port": 443
-    },
-    {
-      "id": "3e45db8d0dc20c55a53c16e8900bac2a",
-      "address": "2a12:e340:300::1768:a95f",
-      "type": "IPv6",
-      "provider": "dnscry.pt-tbilisi-ipv6",
-      "name": "dnscry.pt-tbilisi-ipv6",
-      "sources": [
-        "dnscrypt"
-      ],
-      "categories": [
-        "Standard"
-      ],
-      "protocols": [
-        "DNS",
-        "DNSCrypt"
-      ],
-      "status": "active",
-      "dnscrypt": true,
-      "description": "dnscry.pt Tbilisi resolver. IPv6 endpoint. Operated by dnscry.pt. No query logs, no intentional filtering, blocking, redirecting or rewriting, DNSSEC validation. All dnscry.pt resolvers can also be used as Anonymized DNSCrypt relays. https://www.dnscry.pt",
-      "hostname": "2.dnscrypt-cert.dnscry.pt",
-      "port": 443
-    },
-    {
-      "id": "444ad7ed1c592d4e016cf3413a6be33e",
-      "address": "85.90.197.7",
-      "type": "IPv4",
-      "provider": "dnscry.pt-thessaloniki-ipv4",
-      "name": "dnscry.pt-thessaloniki-ipv4",
-      "sources": [
-        "dnscrypt"
-      ],
-      "categories": [
-        "Standard"
-      ],
-      "protocols": [
-        "DNS",
-        "DNSCrypt"
-      ],
-      "status": "active",
-      "dnscrypt": true,
-      "description": "dnscry.pt Thessaloniki resolver. IPv4 endpoint. Operated by dnscry.pt. No query logs, no intentional filtering, blocking, redirecting or rewriting, DNSSEC validation. All dnscry.pt resolvers can also be used as Anonymized DNSCrypt relays. https://www.dnscry.pt",
-      "hostname": "2.dnscrypt-cert.dnscry.pt",
-      "port": 443
-    },
-    {
-      "id": "efe399d538620b66b80370cd20131469",
-      "address": "2a12:6fc3:8000::19",
-      "type": "IPv6",
-      "provider": "dnscry.pt-thessaloniki-ipv6",
-      "name": "dnscry.pt-thessaloniki-ipv6",
-      "sources": [
-        "dnscrypt"
-      ],
-      "categories": [
-        "Standard"
-      ],
-      "protocols": [
-        "DNS",
-        "DNSCrypt"
-      ],
-      "status": "active",
-      "dnscrypt": true,
-      "description": "dnscry.pt Thessaloniki resolver. IPv6 endpoint. Operated by dnscry.pt. No query logs, no intentional filtering, blocking, redirecting or rewriting, DNSSEC validation. All dnscry.pt resolvers can also be used as Anonymized DNSCrypt relays. https://www.dnscry.pt",
       "hostname": "2.dnscrypt-cert.dnscry.pt",
       "port": 443
     },
@@ -12694,30 +11488,6 @@
       "path": "/dns-query"
     },
     {
-      "id": "4b82e04e720af06da75572a75d509660",
-      "address": "164.70.114.51",
-      "type": "IPv4",
-      "provider": "ekinao-doh-ipv4",
-      "name": "ekinao-doh-ipv4",
-      "sources": [
-        "dnscrypt",
-        "curl"
-      ],
-      "categories": [
-        "Unfiltered"
-      ],
-      "protocols": [
-        "DNS",
-        "DoH"
-      ],
-      "status": "active",
-      "doh_url": "https://dns.ekinao.com/dns-query",
-      "description": "Operated by https://www.ekinao.com No logging, no filtering, DNSSEC validation enabled, no EDNS. Service page: https://www.ekinao.com/publicdns.html",
-      "hostname": "dns.ekinao.com",
-      "port": 443,
-      "path": "/dns-query"
-    },
-    {
       "id": "8eacbb41d0e0b9d99b67aaa72d370c01",
       "address": "80.67.169.40",
       "type": "IPv4",
@@ -12809,6 +11579,103 @@
       "hostname": "ordns.he.net",
       "port": 443,
       "path": "/dns-query"
+    },
+    {
+      "id": "0bde08850e987ae48fa6e166b922f269",
+      "address": "46.226.108.173",
+      "type": "IPv4",
+      "provider": "hostuxdns",
+      "name": "hostuxdns",
+      "sources": [
+        "dnscrypt",
+        "curl"
+      ],
+      "categories": [
+        "Security"
+      ],
+      "protocols": [
+        "DNS",
+        "DoH"
+      ],
+      "status": "active",
+      "doh_url": "https://dns.hostux.net/dns-query",
+      "description": "HostuxDNS Standard: DoH resolver without filtering, DNSSEC, no ECS, Luxembourg. Free and non-commercial, own recursive resolvers (Unbound), no third-party upstream. Two servers in Luxembourg. Supports DoH (HTTP/2 and HTTP/3), DoT and DoQ. DNS queries are never written to disk; client IP addresses are kept in memory for up to 24 hours for abuse protection. Operated by Hostux. https://dns.hostux.net",
+      "hostname": "dns.hostux.net",
+      "port": 443,
+      "path": "/dns-query"
+    },
+    {
+      "id": "9bf459ea3c8e60a7d61b4fad79a206bf",
+      "address": "46.226.108.173",
+      "type": "IPv4",
+      "provider": "hostuxdns-ads",
+      "name": "hostuxdns-ads",
+      "sources": [
+        "dnscrypt"
+      ],
+      "categories": [
+        "AdBlock"
+      ],
+      "protocols": [
+        "DNS",
+        "DoH"
+      ],
+      "status": "active",
+      "doh_url": "https://dns.hostux.net/ads",
+      "description": "HostuxDNS Balanced: blocks ads and common trackers, DNSSEC, no ECS, Luxembourg. Same resolvers as hostuxdns, with the OISD Big ad and tracker blocklist. Operated by Hostux. https://dns.hostux.net/en/profiles.html",
+      "hostname": "dns.hostux.net",
+      "port": 443,
+      "path": "/ads"
+    },
+    {
+      "id": "747fba67baf4aea4a60f143038c6f136",
+      "address": "46.226.108.173",
+      "type": "IPv4",
+      "provider": "hostuxdns-family",
+      "name": "hostuxdns-family",
+      "sources": [
+        "dnscrypt"
+      ],
+      "categories": [
+        "AdBlock",
+        "Family",
+        "Adult Filter"
+      ],
+      "protocols": [
+        "DNS",
+        "DoH"
+      ],
+      "status": "active",
+      "doh_url": "https://dns.hostux.net/family",
+      "description": "HostuxDNS Family: Balanced plus adult content and gambling blocking, DNSSEC, no ECS, Luxembourg. Same resolvers as hostuxdns, with ad, tracker, adult content and gambling blocklists. Operated by Hostux. https://dns.hostux.net/en/profiles.html",
+      "hostname": "dns.hostux.net",
+      "port": 443,
+      "path": "/family"
+    },
+    {
+      "id": "d0625da2a5639d74c3815ff755caf618",
+      "address": "46.226.108.173",
+      "type": "IPv4",
+      "provider": "hostuxdns-strict",
+      "name": "hostuxdns-strict",
+      "sources": [
+        "dnscrypt"
+      ],
+      "categories": [
+        "AdBlock",
+        "Security",
+        "Malware"
+      ],
+      "protocols": [
+        "DNS",
+        "DoH"
+      ],
+      "status": "active",
+      "doh_url": "https://dns.hostux.net/strict",
+      "description": "HostuxDNS Strict: Balanced plus extended tracking and threat blocking, DNSSEC, no ECS, Luxembourg. Same resolvers as hostuxdns, with ad, tracker, extended tracking, phishing and malware blocklists. Operated by Hostux. https://dns.hostux.net/en/profiles.html",
+      "hostname": "dns.hostux.net",
+      "port": 443,
+      "path": "/strict"
     },
     {
       "id": "1df5a1650afee6332473035d832fea09",
@@ -12944,6 +11811,30 @@
       "doh_url": "https://doh.lacontrevoie.fr/dns-query",
       "description": "La Contre-Voie non-filtering public resolver. Located in Falkenstein, Germany. DNSSEC validation. Keeps connection logs for 14 days. Does not keep DNS query contents. Operated by La Contre-Voie. Service page: https://lacontrevoie.fr/services/doh/",
       "hostname": "doh.lacontrevoie.fr",
+      "port": 443,
+      "path": "/dns-query"
+    },
+    {
+      "id": "56b3d7c8a589aa9d9344c2001cafef13",
+      "address": "51.89.95.33",
+      "type": "IPv4",
+      "provider": "ledns-de",
+      "name": "ledns-de",
+      "sources": [
+        "dnscrypt",
+        "curl"
+      ],
+      "categories": [
+        "Unfiltered"
+      ],
+      "protocols": [
+        "DNS",
+        "DoH"
+      ],
+      "status": "active",
+      "doh_url": "https://ledns.eu/dns-query",
+      "description": "a free, uncensored, privacy-respecting public dns resolver. no filtering. no bullshit. fully hosted in Limburg, DE. https://ledns.eu/",
+      "hostname": "ledns.eu",
       "port": 443,
       "path": "/dns-query"
     },
@@ -14289,7 +13180,7 @@
       ],
       "status": "active",
       "dnscrypt": true,
-      "description": "searx.se Swedish resolver. IPv4 endpoint. No filtering, no logging. Operated by the searx.se project. Service page: https://searx.se/",
+      "description": "searx.se Swedish resolver. IPv4 endpoint. No filtering, no logging. Operated by the searx.se project.",
       "hostname": "2.dnscrypt-cert.searx-cc",
       "port": 5443
     },
@@ -14311,31 +13202,9 @@
       ],
       "status": "active",
       "dnscrypt": true,
-      "description": "searx.se Swedish resolver. IPv6 endpoint. No filtering, no logging. Operated by the searx.se project. Service page: https://searx.se/",
+      "description": "searx.se Swedish resolver. IPv6 endpoint. No filtering, no logging. Operated by the searx.se project.",
       "hostname": "2.dnscrypt-cert.searx-cc",
       "port": 5443
-    },
-    {
-      "id": "b77774dcc16940d622cde3b3d2ce91cd",
-      "address": "185.66.143.178",
-      "type": "IPv4",
-      "provider": "serbica",
-      "name": "serbica",
-      "sources": [
-        "dnscrypt"
-      ],
-      "categories": [
-        "Standard"
-      ],
-      "protocols": [
-        "DNS",
-        "DNSCrypt"
-      ],
-      "status": "active",
-      "dnscrypt": true,
-      "description": "Serbica public resolver in the Netherlands. Provided by https://litepay.ch",
-      "hostname": "2.dnscrypt-cert.serbica",
-      "port": 5353
     },
     {
       "id": "726748c3d669e30ee87d784668984d7e",
@@ -16506,6 +15375,29 @@
       "path": "/dns-query"
     },
     {
+      "id": "d23e32aa919191aaee1d6c5b569291ba",
+      "address": "dns.ekinao.com",
+      "type": "DoH",
+      "provider": "ekinao",
+      "name": "ekinao",
+      "sources": [
+        "curl"
+      ],
+      "categories": [
+        "Standard"
+      ],
+      "protocols": [
+        "DNS",
+        "DoH"
+      ],
+      "status": "active",
+      "doh_url": "https://dns.ekinao.com/dns-query",
+      "description": "DoH server provided by Ekinao",
+      "hostname": "dns.ekinao.com",
+      "port": 443,
+      "path": "/dns-query"
+    },
+    {
       "id": "dcc8074fb8f815b5ffe80462f38b02fa",
       "address": "dns.elemental.software",
       "type": "DoH",
@@ -17182,29 +16074,6 @@
       "path": "/dns-query"
     },
     {
-      "id": "22e693e24a34d201e44d1ab91202afc8",
-      "address": "dns.hostux.net",
-      "type": "DoH",
-      "provider": "hostuxdns",
-      "name": "hostuxdns",
-      "sources": [
-        "curl"
-      ],
-      "categories": [
-        "Standard"
-      ],
-      "protocols": [
-        "DNS",
-        "DoH"
-      ],
-      "status": "active",
-      "doh_url": "https://dns.hostux.net/dns-query",
-      "description": "DoH server provided by HostuxDNS",
-      "hostname": "dns.hostux.net",
-      "port": 443,
-      "path": "/dns-query"
-    },
-    {
       "id": "50ee9136e9d8c460a41b2a9023ffa1f2",
       "address": "doth.huque.com",
       "type": "DoH",
@@ -17475,29 +16344,6 @@
       "dot": "krctech.dev",
       "description": "DoT server provided by krctech.dev",
       "hostname": "krctech.dev"
-    },
-    {
-      "id": "20541171c004c212cb9b8a5ffbe3f32e",
-      "address": "ledns.eu",
-      "type": "DoH",
-      "provider": "le_dns",
-      "name": "le_dns",
-      "sources": [
-        "curl"
-      ],
-      "categories": [
-        "Standard"
-      ],
-      "protocols": [
-        "DNS",
-        "DoH"
-      ],
-      "status": "active",
-      "doh_url": "https://ledns.eu/dns-query",
-      "description": "DoH server provided by le_dns",
-      "hostname": "ledns.eu",
-      "port": 443,
-      "path": "/dns-query"
     },
     {
       "id": "a0a5e1752035b8e2f7a4de0b6eb424d9",

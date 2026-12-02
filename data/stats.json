@@ -1,17 +1,17 @@
 {
-  "total_dns": 985,
-  "total_ipv4": 449,
-  "total_ipv6": 191,
-  "total_doh": 507,
+  "total_dns": 933,
+  "total_ipv4": 416,
+  "total_ipv6": 173,
+  "total_doh": 492,
   "total_dot": 77,
-  "total_dnscrypt": 401,
-  "total_standard": 803,
+  "total_dnscrypt": 364,
+  "total_standard": 747,
   "total_private": 2,
-  "total_family": 32,
-  "total_adblock": 60,
-  "total_security": 56,
-  "total_malware": 38,
+  "total_family": 33,
+  "total_adblock": 63,
+  "total_security": 58,
+  "total_malware": 39,
   "total_freeshekan": 0,
   "total_sources": 2,
-  "last_updated": "2026-12-01T12:39:58.673336+00:00"
+  "last_updated": "2026-12-02T18:50:52.805743+00:00"
 }
