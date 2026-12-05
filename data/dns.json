@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-03T22:34:06.947453+00:00",
-  "total": 929,
+  "updated_at": "2026-12-05T04:56:13.434340+00:00",
+  "total": 940,
   "categories": {
     "AdBlock": 63,
     "Adult Filter": 39,
@@ -9,7 +9,7 @@
     "Malware": 39,
     "Private": 2,
     "Security": 58,
-    "Standard": 742,
+    "Standard": 753,
     "Unfiltered": 72
   },
   "dns": [
@@ -11445,7 +11445,8 @@
       "provider": "dremaxx",
       "name": "dremaxx",
       "sources": [
-        "dnscrypt"
+        "dnscrypt",
+        "curl"
       ],
       "categories": [
         "Unfiltered"
@@ -11468,7 +11469,8 @@
       "provider": "dremaxx-family",
       "name": "dremaxx-family",
       "sources": [
-        "dnscrypt"
+        "dnscrypt",
+        "curl"
       ],
       "categories": [
         "AdBlock",
@@ -13789,6 +13791,29 @@
       "path": "/dns-query"
     },
     {
+      "id": "d5a2c133a1b842ce1d084be8160ae298",
+      "address": "dnsnl.alekberg.net",
+      "type": "DoH",
+      "provider": "alekberg",
+      "name": "alekberg",
+      "sources": [
+        "curl"
+      ],
+      "categories": [
+        "Standard"
+      ],
+      "protocols": [
+        "DNS",
+        "DoH"
+      ],
+      "status": "active",
+      "doh_url": "https://dnsnl.alekberg.net/dns-query",
+      "description": "DoH server provided by alekberg",
+      "hostname": "dnsnl.alekberg.net",
+      "port": 443,
+      "path": "/dns-query"
+    },
+    {
       "id": "af923d06c9b64fbb1fc719210066fcc3",
       "address": "nsec.arnor.org",
       "type": "DoH",
@@ -13986,6 +14011,29 @@
       "doh_url": "https://dns.bmwhocking.com/dns-query",
       "description": "DoH server provided by Ben Hocking",
       "hostname": "dns.bmwhocking.com",
+      "port": 443,
+      "path": "/dns-query"
+    },
+    {
+      "id": "29e1f04a8e97cdd87154138310ee2a40",
+      "address": "dns.bezmezhau.com",
+      "type": "DoH",
+      "provider": "bezmezhau",
+      "name": "bezmezhau",
+      "sources": [
+        "curl"
+      ],
+      "categories": [
+        "Standard"
+      ],
+      "protocols": [
+        "DNS",
+        "DoH"
+      ],
+      "status": "active",
+      "doh_url": "https://dns.bezmezhau.com/dns-query",
+      "description": "DoH server provided by bezmezhau",
+      "hostname": "dns.bezmezhau.com",
       "port": 443,
       "path": "/dns-query"
     },
@@ -14484,6 +14532,52 @@
       "doh_url": "https://dns.conversoempire.tech/dns-query",
       "description": "DoH server provided by conversoempire",
       "hostname": "dns.conversoempire.tech",
+      "port": 443,
+      "path": "/dns-query"
+    },
+    {
+      "id": "d8cd1a949c309d6945df72de1e2cfd12",
+      "address": "dns.cooldns.one",
+      "type": "DoH",
+      "provider": "cooldns",
+      "name": "cooldns",
+      "sources": [
+        "curl"
+      ],
+      "categories": [
+        "Standard"
+      ],
+      "protocols": [
+        "DNS",
+        "DoH"
+      ],
+      "status": "active",
+      "doh_url": "https://dns.cooldns.one/dns-query",
+      "description": "DoH server provided by cooldns",
+      "hostname": "dns.cooldns.one",
+      "port": 443,
+      "path": "/dns-query"
+    },
+    {
+      "id": "edd9f1cda3642e4375a5ba6d5f11c195",
+      "address": "us.dns.cooldns.one",
+      "type": "DoH",
+      "provider": "cooldns usa",
+      "name": "cooldns usa",
+      "sources": [
+        "curl"
+      ],
+      "categories": [
+        "Standard"
+      ],
+      "protocols": [
+        "DNS",
+        "DoH"
+      ],
+      "status": "active",
+      "doh_url": "https://us.dns.cooldns.one/dns-query",
+      "description": "DoH server provided by cooldns USA",
+      "hostname": "us.dns.cooldns.one",
       "port": 443,
       "path": "/dns-query"
     },
@@ -15684,6 +15778,50 @@
       "dot": "familiamv.net",
       "description": "DoT server provided by ❌",
       "hostname": "familiamv.net"
+    },
+    {
+      "id": "a88a7e02f28d3edb70da487e49ae9e27",
+      "address": "dns.fancyorg.at",
+      "type": "DoH",
+      "provider": "❌",
+      "name": "❌",
+      "sources": [
+        "curl"
+      ],
+      "categories": [
+        "Standard"
+      ],
+      "protocols": [
+        "DNS",
+        "DoH"
+      ],
+      "status": "active",
+      "doh_url": "https://dns.fancyorg.at/dns-query",
+      "description": "DoH server provided by ❌",
+      "hostname": "dns.fancyorg.at",
+      "port": 443,
+      "path": "/dns-query"
+    },
+    {
+      "id": "e814469fbcbbc3b77785fcccbb659c77",
+      "address": "fancyorg.at",
+      "type": "DoT",
+      "provider": "❌",
+      "name": "❌",
+      "sources": [
+        "curl"
+      ],
+      "categories": [
+        "Standard"
+      ],
+      "protocols": [
+        "DNS",
+        "DoT"
+      ],
+      "status": "active",
+      "dot": "fancyorg.at",
+      "description": "DoT server provided by ❌",
+      "hostname": "fancyorg.at"
     },
     {
       "id": "53fc7d652df986b5468583f123b95a7f",
@@ -18602,6 +18740,29 @@
       "hostname": "tls-data.de"
     },
     {
+      "id": "1ef545fa6be69cb07343c1c9b91a27ea",
+      "address": "dns.theazizi.ir",
+      "type": "DoH",
+      "provider": "thegreatazizi all",
+      "name": "thegreatazizi all",
+      "sources": [
+        "curl"
+      ],
+      "categories": [
+        "Standard"
+      ],
+      "protocols": [
+        "DNS",
+        "DoH"
+      ],
+      "status": "active",
+      "doh_url": "https://dns.theazizi.ir/dns-query",
+      "description": "DoH server provided by TheGreatAzizi All",
+      "hostname": "dns.theazizi.ir",
+      "port": 443,
+      "path": "/dns-query"
+    },
+    {
       "id": "e49c0e26069e9d7ac5e106765673cb6f",
       "address": "xyz01-srv.unrulycitizen.com",
       "type": "DoH",
@@ -20221,6 +20382,29 @@
       "path": "/public-dns/dot-doh/"
     },
     {
+      "id": "3470b96b20945c606a5994f1bc8ff2ab",
+      "address": "dremaxx.de",
+      "type": "DoH",
+      "provider": "sign in",
+      "name": "sign in",
+      "sources": [
+        "curl"
+      ],
+      "categories": [
+        "Standard"
+      ],
+      "protocols": [
+        "DNS",
+        "DoH"
+      ],
+      "status": "active",
+      "doh_url": "https://dremaxx.de/en/dns-resolvers",
+      "description": "DoH server provided by Sign in",
+      "hostname": "dremaxx.de",
+      "port": 443,
+      "path": "/en/dns-resolvers"
+    },
+    {
       "id": "48cbed06a709a47413d16a7b481fd863",
       "address": "www.ekinao.com",
       "type": "DoH",
@@ -20819,6 +21003,29 @@
       "path": "/html/draft-vixie-dnsext-dns0x20-00"
     },
     {
+      "id": "99b8d768d47066f09d66b2ece4fb4fc8",
+      "address": "github.com",
+      "type": "DoH",
+      "provider": "sign in",
+      "name": "sign in",
+      "sources": [
+        "curl"
+      ],
+      "categories": [
+        "Standard"
+      ],
+      "protocols": [
+        "DNS",
+        "DoH"
+      ],
+      "status": "active",
+      "doh_url": "https://github.com/TheGreatAzizi/Secure-DNS-over-HTTPS-Cloudflare-Worker",
+      "description": "DoH server provided by Sign in",
+      "hostname": "github.com",
+      "port": 443,
+      "path": "/TheGreatAzizi/Secure-DNS-over-HTTPS-Cloudflare-Worker"
+    },
+    {
       "id": "5c95b61b64a6f57deb57311d7c768074",
       "address": "blog.uncensoreddns.org",
       "type": "DoH",
@@ -21023,6 +21230,48 @@
       "dot": "dnssec-failed.org",
       "description": "DoT server provided by Sign in",
       "hostname": "dnssec-failed.org"
+    },
+    {
+      "id": "f6dedddb2ad706dc4c2f0280ddeffe95",
+      "address": "icann.org",
+      "type": "DoT",
+      "provider": "sign in",
+      "name": "sign in",
+      "sources": [
+        "curl"
+      ],
+      "categories": [
+        "Standard"
+      ],
+      "protocols": [
+        "DNS",
+        "DoT"
+      ],
+      "status": "active",
+      "dot": "icann.org",
+      "description": "DoT server provided by Sign in",
+      "hostname": "icann.org"
+    },
+    {
+      "id": "3410eea4997a55b6f705282771ef6401",
+      "address": "example.com",
+      "type": "DoT",
+      "provider": "sign in",
+      "name": "sign in",
+      "sources": [
+        "curl"
+      ],
+      "categories": [
+        "Standard"
+      ],
+      "protocols": [
+        "DNS",
+        "DoT"
+      ],
+      "status": "active",
+      "dot": "example.com",
+      "description": "DoT server provided by Sign in",
+      "hostname": "example.com"
     }
   ]
 }
