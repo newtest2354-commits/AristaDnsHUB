@@ -1,15 +1,15 @@
 {
   "version": 1,
-  "updated_at": "2026-12-05T04:56:13.434340+00:00",
-  "total": 940,
+  "updated_at": "2026-12-08T08:50:47.632222+00:00",
+  "total": 926,
   "categories": {
-    "AdBlock": 63,
+    "AdBlock": 62,
     "Adult Filter": 39,
     "Family": 33,
     "Malware": 39,
     "Private": 2,
-    "Security": 58,
-    "Standard": 753,
+    "Security": 57,
+    "Standard": 740,
     "Unfiltered": 72
   },
   "dns": [
@@ -17176,29 +17176,6 @@
       "path": "/dns-query"
     },
     {
-      "id": "69105e87fde8cffb8673cc0e8b156f81",
-      "address": "au-syd-w-f-1.nashkan.net",
-      "type": "DoH",
-      "provider": "❌",
-      "name": "❌",
-      "sources": [
-        "curl"
-      ],
-      "categories": [
-        "Standard"
-      ],
-      "protocols": [
-        "DNS",
-        "DoH"
-      ],
-      "status": "active",
-      "doh_url": "https://au-syd-w-f-1.nashkan.net/dns-query",
-      "description": "DoH server provided by ❌",
-      "hostname": "au-syd-w-f-1.nashkan.net",
-      "port": 443,
-      "path": "/dns-query"
-    },
-    {
       "id": "6dc1611a5293378b902ba405fe8477a1",
       "address": "gb-lon-w-p-2.nashkan.net",
       "type": "DoH",
@@ -17264,29 +17241,6 @@
       "doh_url": "https://sg-w-p-1.nashkan.net/dns-query",
       "description": "DoH server provided by ❌",
       "hostname": "sg-w-p-1.nashkan.net",
-      "port": 443,
-      "path": "/dns-query"
-    },
-    {
-      "id": "dc60ca8a4df90decb3879ee9f45f0220",
-      "address": "us-chi-w-p-1.nashkan.net",
-      "type": "DoH",
-      "provider": "❌",
-      "name": "❌",
-      "sources": [
-        "curl"
-      ],
-      "categories": [
-        "Standard"
-      ],
-      "protocols": [
-        "DNS",
-        "DoH"
-      ],
-      "status": "active",
-      "doh_url": "https://us-chi-w-p-1.nashkan.net/dns-query",
-      "description": "DoH server provided by ❌",
-      "hostname": "us-chi-w-p-1.nashkan.net",
       "port": 443,
       "path": "/dns-query"
     },
@@ -17446,50 +17400,6 @@
       "hostname": "doh-dilution-to-upstreams-adguardhome.nicolas-dorriere.fr",
       "port": 443,
       "path": "/dns-query"
-    },
-    {
-      "id": "51bfb5f95a3d406768a68058469a1ec7",
-      "address": "doh.niyawe.de",
-      "type": "DoH",
-      "provider": "niyawe",
-      "name": "niyawe",
-      "sources": [
-        "curl"
-      ],
-      "categories": [
-        "Standard"
-      ],
-      "protocols": [
-        "DNS",
-        "DoH"
-      ],
-      "status": "active",
-      "doh_url": "https://doh.niyawe.de/dns-query",
-      "description": "DoH server provided by NiYaWe",
-      "hostname": "doh.niyawe.de",
-      "port": 443,
-      "path": "/dns-query"
-    },
-    {
-      "id": "74854b08cbe13f6e8d5e7fa39b243269",
-      "address": "dot.niyawe.de",
-      "type": "DoT",
-      "provider": "niyawe",
-      "name": "niyawe",
-      "sources": [
-        "curl"
-      ],
-      "categories": [
-        "Standard"
-      ],
-      "protocols": [
-        "DNS",
-        "DoT"
-      ],
-      "status": "active",
-      "dot": "dot.niyawe.de",
-      "description": "DoT server provided by NiYaWe",
-      "hostname": "dot.niyawe.de"
     },
     {
       "id": "3ecb40552c364a8ac558ba7ea335b773",
@@ -19945,98 +19855,6 @@
       "path": "/serverless-dns/serverless-dns"
     },
     {
-      "id": "9760ca6666ba58fa8f926ba03d0a2137",
-      "address": "github.com",
-      "type": "DoH",
-      "provider": "sign in",
-      "name": "sign in",
-      "sources": [
-        "curl"
-      ],
-      "categories": [
-        "Standard"
-      ],
-      "protocols": [
-        "DNS",
-        "DoH"
-      ],
-      "status": "active",
-      "doh_url": "https://github.com/hagezi/dns-blocklists",
-      "description": "DoH server provided by Sign in",
-      "hostname": "github.com",
-      "port": 443,
-      "path": "/hagezi/dns-blocklists"
-    },
-    {
-      "id": "080502f01ff5b2aa25eb7da1bb0a634e",
-      "address": "github.com",
-      "type": "DoH",
-      "provider": "sign in",
-      "name": "sign in",
-      "sources": [
-        "curl"
-      ],
-      "categories": [
-        "Standard"
-      ],
-      "protocols": [
-        "DNS",
-        "DoH"
-      ],
-      "status": "active",
-      "doh_url": "https://github.com/dibdot/DoH-IP-blocklists",
-      "description": "DoH server provided by Sign in",
-      "hostname": "github.com",
-      "port": 443,
-      "path": "/dibdot/DoH-IP-blocklists"
-    },
-    {
-      "id": "a399f4ad50be29e60f889c16387f962c",
-      "address": "github.com",
-      "type": "DoH",
-      "provider": "sign in",
-      "name": "sign in",
-      "sources": [
-        "curl"
-      ],
-      "categories": [
-        "Standard"
-      ],
-      "protocols": [
-        "DNS",
-        "DoH"
-      ],
-      "status": "active",
-      "doh_url": "https://github.com/DNSCrypt/dnscrypt-resolvers/issues/813",
-      "description": "DoH server provided by Sign in",
-      "hostname": "github.com",
-      "port": 443,
-      "path": "/DNSCrypt/dnscrypt-resolvers/issues/813"
-    },
-    {
-      "id": "a8c58568d5dcae1cdbd9e87434416854",
-      "address": "github.com",
-      "type": "DoH",
-      "provider": "sign in",
-      "name": "sign in",
-      "sources": [
-        "curl"
-      ],
-      "categories": [
-        "Standard"
-      ],
-      "protocols": [
-        "DNS",
-        "DoH"
-      ],
-      "status": "active",
-      "doh_url": "https://github.com/dohduuh/DNS-over-HTTPS",
-      "description": "DoH server provided by Sign in",
-      "hostname": "github.com",
-      "port": 443,
-      "path": "/dohduuh/DNS-over-HTTPS/"
-    },
-    {
       "id": "cc3eb8c536b90e1401a46cd2578f00d0",
       "address": "adguard-dns.io",
       "type": "DoH",
@@ -21139,139 +20957,6 @@
       "hostname": "wikitech.wikimedia.org",
       "port": 443,
       "path": "/wiki/Wikimedia_DNS"
-    },
-    {
-      "id": "bf84e24663b4eb851cf1d0ef1a94bb14",
-      "address": "adguard.com",
-      "type": "DoH",
-      "provider": "sign in",
-      "name": "sign in",
-      "sources": [
-        "curl"
-      ],
-      "categories": [
-        "AdBlock",
-        "Security"
-      ],
-      "protocols": [
-        "DNS",
-        "DoH"
-      ],
-      "status": "active",
-      "doh_url": "https://adguard.com/kb/general/browsing-security",
-      "description": "DoH server provided by Sign in",
-      "hostname": "adguard.com",
-      "port": 443,
-      "path": "/kb/general/browsing-security/"
-    },
-    {
-      "id": "0519c1ddeca2c1e9c82cd1798c6b035c",
-      "address": "en.wikipedia.org",
-      "type": "DoH",
-      "provider": "sign in",
-      "name": "sign in",
-      "sources": [
-        "curl"
-      ],
-      "categories": [
-        "Standard"
-      ],
-      "protocols": [
-        "DNS",
-        "DoH"
-      ],
-      "status": "active",
-      "doh_url": "https://en.wikipedia.org/wiki/DNS_over_TLS",
-      "description": "DoH server provided by Sign in",
-      "hostname": "en.wikipedia.org",
-      "port": 443,
-      "path": "/wiki/DNS_over_TLS"
-    },
-    {
-      "id": "4bfc61ddd68d2bc9271e585f2c666d71",
-      "address": "developers.google.com",
-      "type": "DoH",
-      "provider": "sign in",
-      "name": "sign in",
-      "sources": [
-        "curl"
-      ],
-      "categories": [
-        "Standard"
-      ],
-      "protocols": [
-        "DNS",
-        "DoH"
-      ],
-      "status": "active",
-      "doh_url": "https://developers.google.com/speed/public-dns/docs/using",
-      "description": "DoH server provided by Sign in",
-      "hostname": "developers.google.com",
-      "port": 443,
-      "path": "/speed/public-dns/docs/using"
-    },
-    {
-      "id": "b9a7db96850e1bf5d97ae22cfa42d3c9",
-      "address": "dnssec-failed.org",
-      "type": "DoT",
-      "provider": "sign in",
-      "name": "sign in",
-      "sources": [
-        "curl"
-      ],
-      "categories": [
-        "Standard"
-      ],
-      "protocols": [
-        "DNS",
-        "DoT"
-      ],
-      "status": "active",
-      "dot": "dnssec-failed.org",
-      "description": "DoT server provided by Sign in",
-      "hostname": "dnssec-failed.org"
-    },
-    {
-      "id": "f6dedddb2ad706dc4c2f0280ddeffe95",
-      "address": "icann.org",
-      "type": "DoT",
-      "provider": "sign in",
-      "name": "sign in",
-      "sources": [
-        "curl"
-      ],
-      "categories": [
-        "Standard"
-      ],
-      "protocols": [
-        "DNS",
-        "DoT"
-      ],
-      "status": "active",
-      "dot": "icann.org",
-      "description": "DoT server provided by Sign in",
-      "hostname": "icann.org"
-    },
-    {
-      "id": "3410eea4997a55b6f705282771ef6401",
-      "address": "example.com",
-      "type": "DoT",
-      "provider": "sign in",
-      "name": "sign in",
-      "sources": [
-        "curl"
-      ],
-      "categories": [
-        "Standard"
-      ],
-      "protocols": [
-        "DNS",
-        "DoT"
-      ],
-      "status": "active",
-      "dot": "example.com",
-      "description": "DoT server provided by Sign in",
-      "hostname": "example.com"
     }
   ]
 }
