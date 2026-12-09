@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-08T08:50:47.632222+00:00",
-  "total": 926,
+  "updated_at": "2026-12-09T08:15:48.487278+00:00",
+  "total": 931,
   "categories": {
     "AdBlock": 62,
     "Adult Filter": 39,
@@ -9,7 +9,7 @@
     "Malware": 39,
     "Private": 2,
     "Security": 57,
-    "Standard": 740,
+    "Standard": 745,
     "Unfiltered": 72
   },
   "dns": [
@@ -20957,6 +20957,115 @@
       "hostname": "wikitech.wikimedia.org",
       "port": 443,
       "path": "/wiki/Wikimedia_DNS"
+    },
+    {
+      "id": "a399f4ad50be29e60f889c16387f962c",
+      "address": "github.com",
+      "type": "DoH",
+      "provider": "sign in",
+      "name": "sign in",
+      "sources": [
+        "curl"
+      ],
+      "categories": [
+        "Standard"
+      ],
+      "protocols": [
+        "DNS",
+        "DoH"
+      ],
+      "status": "active",
+      "doh_url": "https://github.com/DNSCrypt/dnscrypt-resolvers/issues/813",
+      "description": "DoH server provided by Sign in",
+      "hostname": "github.com",
+      "port": 443,
+      "path": "/DNSCrypt/dnscrypt-resolvers/issues/813"
+    },
+    {
+      "id": "a8c58568d5dcae1cdbd9e87434416854",
+      "address": "github.com",
+      "type": "DoH",
+      "provider": "sign in",
+      "name": "sign in",
+      "sources": [
+        "curl"
+      ],
+      "categories": [
+        "Standard"
+      ],
+      "protocols": [
+        "DNS",
+        "DoH"
+      ],
+      "status": "active",
+      "doh_url": "https://github.com/dohduuh/DNS-over-HTTPS",
+      "description": "DoH server provided by Sign in",
+      "hostname": "github.com",
+      "port": 443,
+      "path": "/dohduuh/DNS-over-HTTPS/"
+    },
+    {
+      "id": "b9a7db96850e1bf5d97ae22cfa42d3c9",
+      "address": "dnssec-failed.org",
+      "type": "DoT",
+      "provider": "sign in",
+      "name": "sign in",
+      "sources": [
+        "curl"
+      ],
+      "categories": [
+        "Standard"
+      ],
+      "protocols": [
+        "DNS",
+        "DoT"
+      ],
+      "status": "active",
+      "dot": "dnssec-failed.org",
+      "description": "DoT server provided by Sign in",
+      "hostname": "dnssec-failed.org"
+    },
+    {
+      "id": "f6dedddb2ad706dc4c2f0280ddeffe95",
+      "address": "icann.org",
+      "type": "DoT",
+      "provider": "sign in",
+      "name": "sign in",
+      "sources": [
+        "curl"
+      ],
+      "categories": [
+        "Standard"
+      ],
+      "protocols": [
+        "DNS",
+        "DoT"
+      ],
+      "status": "active",
+      "dot": "icann.org",
+      "description": "DoT server provided by Sign in",
+      "hostname": "icann.org"
+    },
+    {
+      "id": "3410eea4997a55b6f705282771ef6401",
+      "address": "example.com",
+      "type": "DoT",
+      "provider": "sign in",
+      "name": "sign in",
+      "sources": [
+        "curl"
+      ],
+      "categories": [
+        "Standard"
+      ],
+      "protocols": [
+        "DNS",
+        "DoT"
+      ],
+      "status": "active",
+      "dot": "example.com",
+      "description": "DoT server provided by Sign in",
+      "hostname": "example.com"
     }
   ]
 }
