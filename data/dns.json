@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-09T08:15:48.487278+00:00",
+  "updated_at": "2026-12-12T12:42:58.840295+00:00",
   "total": 931,
   "categories": {
     "AdBlock": 62,
@@ -13520,6 +13520,73 @@
       "path": "/dns-query"
     },
     {
+      "id": "11604cc65343de6ab6929d84470967cc",
+      "address": "ns2.4netguides.org",
+      "type": "DoH",
+      "provider": "4netguides",
+      "name": "4netguides",
+      "sources": [
+        "curl"
+      ],
+      "categories": [
+        "Standard"
+      ],
+      "protocols": [
+        "DNS",
+        "DoH"
+      ],
+      "status": "active",
+      "doh_url": "https://ns2.4netguides.org/dns-query",
+      "description": "DoH server provided by 4netguides",
+      "hostname": "ns2.4netguides.org",
+      "port": 443,
+      "path": "/dns-query"
+    },
+    {
+      "id": "f0fc5e04cfab4189a2dead99018bb90e",
+      "address": "dns.a47.me",
+      "type": "DoH",
+      "provider": "❌",
+      "name": "❌",
+      "sources": [
+        "curl"
+      ],
+      "categories": [
+        "Standard"
+      ],
+      "protocols": [
+        "DNS",
+        "DoH"
+      ],
+      "status": "active",
+      "doh_url": "https://dns.a47.me/dns-query",
+      "description": "DoH server provided by ❌",
+      "hostname": "dns.a47.me",
+      "port": 443,
+      "path": "/dns-query"
+    },
+    {
+      "id": "bd06a2dbccb717e97d0bc41486a090c5",
+      "address": "a47.me",
+      "type": "DoT",
+      "provider": "❌",
+      "name": "❌",
+      "sources": [
+        "curl"
+      ],
+      "categories": [
+        "Standard"
+      ],
+      "protocols": [
+        "DNS",
+        "DoT"
+      ],
+      "status": "active",
+      "dot": "a47.me",
+      "description": "DoT server provided by ❌",
+      "hostname": "a47.me"
+    },
+    {
       "id": "864665de71c999223791ae90924e707c",
       "address": "adfreedns.top",
       "type": "DoH",
@@ -13537,8 +13604,31 @@
       ],
       "status": "active",
       "doh_url": "https://adfreedns.top/dns-query",
-      "description": "DoH server provided by Adfreedns",
+      "description": "DoH server provided by adfreedns",
       "hostname": "adfreedns.top",
+      "port": 443,
+      "path": "/dns-query"
+    },
+    {
+      "id": "2d595c95c758c65b77de66a8746ba0a0",
+      "address": "unfiltered.adguard-dns.com",
+      "type": "DoH",
+      "provider": "adguard uncensored",
+      "name": "adguard uncensored",
+      "sources": [
+        "curl"
+      ],
+      "categories": [
+        "Unfiltered"
+      ],
+      "protocols": [
+        "DNS",
+        "DoH"
+      ],
+      "status": "active",
+      "doh_url": "https://unfiltered.adguard-dns.com/dns-query",
+      "description": "DoH server provided by adguard uncensored",
+      "hostname": "unfiltered.adguard-dns.com",
       "port": 443,
       "path": "/dns-query"
     },
@@ -13560,7 +13650,7 @@
       ],
       "status": "active",
       "doh_url": "https://dns.adguard-dns.com/dns-query",
-      "description": "DoH server provided by AdGuard",
+      "description": "DoH server provided by adguard",
       "hostname": "dns.adguard-dns.com",
       "port": 443,
       "path": "/dns-query"
@@ -13584,31 +13674,31 @@
       ],
       "status": "active",
       "doh_url": "https://family.adguard-dns.com/dns-query",
-      "description": "DoH server provided by AdGuard",
+      "description": "DoH server provided by adguard",
       "hostname": "family.adguard-dns.com",
       "port": 443,
       "path": "/dns-query"
     },
     {
-      "id": "2d595c95c758c65b77de66a8746ba0a0",
-      "address": "unfiltered.adguard-dns.com",
+      "id": "d5a2c133a1b842ce1d084be8160ae298",
+      "address": "dnsnl.alekberg.net",
       "type": "DoH",
-      "provider": "adguard uncensored",
-      "name": "adguard uncensored",
+      "provider": "alekberg",
+      "name": "alekberg",
       "sources": [
         "curl"
       ],
       "categories": [
-        "Unfiltered"
+        "Standard"
       ],
       "protocols": [
         "DNS",
         "DoH"
       ],
       "status": "active",
-      "doh_url": "https://unfiltered.adguard-dns.com/dns-query",
-      "description": "DoH server provided by AdGuard Uncensored",
-      "hostname": "unfiltered.adguard-dns.com",
+      "doh_url": "https://dnsnl.alekberg.net/dns-query",
+      "description": "DoH server provided by alekberg",
+      "hostname": "dnsnl.alekberg.net",
       "port": 443,
       "path": "/dns-query"
     },
@@ -13630,7 +13720,7 @@
       ],
       "status": "active",
       "doh_url": "https://dns.alidns.com/dns-query",
-      "description": "DoH server provided by AliDNS",
+      "description": "DoH server provided by alidns",
       "hostname": "dns.alidns.com",
       "port": 443,
       "path": "/dns-query"
@@ -13785,31 +13875,8 @@
       ],
       "status": "active",
       "doh_url": "https://dns.aquilenet.fr/dns-query",
-      "description": "DoH server provided by Aquilenet",
+      "description": "DoH server provided by aquilenet",
       "hostname": "dns.aquilenet.fr",
-      "port": 443,
-      "path": "/dns-query"
-    },
-    {
-      "id": "d5a2c133a1b842ce1d084be8160ae298",
-      "address": "dnsnl.alekberg.net",
-      "type": "DoH",
-      "provider": "alekberg",
-      "name": "alekberg",
-      "sources": [
-        "curl"
-      ],
-      "categories": [
-        "Standard"
-      ],
-      "protocols": [
-        "DNS",
-        "DoH"
-      ],
-      "status": "active",
-      "doh_url": "https://dnsnl.alekberg.net/dns-query",
-      "description": "DoH server provided by alekberg",
-      "hostname": "dnsnl.alekberg.net",
       "port": 443,
       "path": "/dns-query"
     },
@@ -13875,54 +13942,10 @@
       ],
       "status": "active",
       "doh_url": "https://dns.asterimoon.com/dns-query",
-      "description": "DoH server provided by Asteri Moon",
+      "description": "DoH server provided by asteri moon",
       "hostname": "dns.asterimoon.com",
       "port": 443,
       "path": "/dns-query"
-    },
-    {
-      "id": "f0fc5e04cfab4189a2dead99018bb90e",
-      "address": "dns.a47.me",
-      "type": "DoH",
-      "provider": "❌",
-      "name": "❌",
-      "sources": [
-        "curl"
-      ],
-      "categories": [
-        "Standard"
-      ],
-      "protocols": [
-        "DNS",
-        "DoH"
-      ],
-      "status": "active",
-      "doh_url": "https://dns.a47.me/dns-query",
-      "description": "DoH server provided by ❌",
-      "hostname": "dns.a47.me",
-      "port": 443,
-      "path": "/dns-query"
-    },
-    {
-      "id": "bd06a2dbccb717e97d0bc41486a090c5",
-      "address": "a47.me",
-      "type": "DoT",
-      "provider": "❌",
-      "name": "❌",
-      "sources": [
-        "curl"
-      ],
-      "categories": [
-        "Standard"
-      ],
-      "protocols": [
-        "DNS",
-        "DoT"
-      ],
-      "status": "active",
-      "dot": "a47.me",
-      "description": "DoT server provided by ❌",
-      "hostname": "a47.me"
     },
     {
       "id": "1c6d84cde10d23493c9bce45dcdf43a4",
@@ -13986,7 +14009,7 @@
       ],
       "status": "active",
       "doh_url": "https://dns.belnet.be/dns-query",
-      "description": "DoH server provided by Belnet",
+      "description": "DoH server provided by belnet",
       "hostname": "dns.belnet.be",
       "port": 443,
       "path": "/dns-query"
@@ -14009,7 +14032,7 @@
       ],
       "status": "active",
       "doh_url": "https://dns.bmwhocking.com/dns-query",
-      "description": "DoH server provided by Ben Hocking",
+      "description": "DoH server provided by ben hocking",
       "hostname": "dns.bmwhocking.com",
       "port": 443,
       "path": "/dns-query"
@@ -14055,7 +14078,7 @@
       ],
       "status": "active",
       "doh_url": "https://dns.bitservices.io/dns-query",
-      "description": "DoH server provided by BITServices",
+      "description": "DoH server provided by bitservices",
       "hostname": "dns.bitservices.io",
       "port": 443,
       "path": "/dns-query"
@@ -14078,7 +14101,7 @@
       ],
       "status": "active",
       "doh_url": "https://rfree1.blue-shield.at/dns-query",
-      "description": "DoH server provided by Blue Shield Umbrella",
+      "description": "DoH server provided by blue shield umbrella",
       "hostname": "rfree1.blue-shield.at",
       "port": 443,
       "path": "/dns-query"
@@ -14101,7 +14124,7 @@
       ],
       "status": "active",
       "doh_url": "https://rfree2.blue-shield.at/dns-query",
-      "description": "DoH server provided by Blue Shield Umbrella",
+      "description": "DoH server provided by blue shield umbrella",
       "hostname": "rfree2.blue-shield.at",
       "port": 443,
       "path": "/dns-query"
@@ -14212,7 +14235,7 @@
       ],
       "status": "active",
       "doh_url": "https://doh.aaaab3n.moe/dns-query-114514",
-      "description": "DoH server provided by Canarypwn",
+      "description": "DoH server provided by canarypwn",
       "hostname": "doh.aaaab3n.moe",
       "port": 443,
       "path": "/dns-query-114514"
@@ -14279,7 +14302,7 @@
       ],
       "status": "active",
       "doh_url": "https://dns.cert.ee/dns-query",
-      "description": "DoH server provided by CERT Estonia",
+      "description": "DoH server provided by cert estonia",
       "hostname": "dns.cert.ee",
       "port": 443,
       "path": "/dns-query"
@@ -14346,7 +14369,7 @@
       ],
       "status": "active",
       "doh_url": "https://dns.chunghwamc.com/dns-query",
-      "description": "DoH server provided by ChunghwaMC",
+      "description": "DoH server provided by chunghwamc",
       "hostname": "dns.chunghwamc.com",
       "port": 443,
       "path": "/dns-query"
@@ -14369,7 +14392,7 @@
       ],
       "status": "active",
       "doh_url": "https://doh.familyshield.opendns.com/dns-query",
-      "description": "DoH server provided by Cisco Umbrella (OpenDNS)",
+      "description": "DoH server provided by cisco umbrella (opendns)",
       "hostname": "doh.familyshield.opendns.com",
       "port": 443,
       "path": "/dns-query"
@@ -14392,7 +14415,7 @@
       ],
       "status": "active",
       "doh_url": "https://doh.umbrella.com/dns-query",
-      "description": "DoH server provided by Cisco Umbrella (OpenDNS)",
+      "description": "DoH server provided by cisco umbrella (opendns)",
       "hostname": "doh.umbrella.com",
       "port": 443,
       "path": "/dns-query"
@@ -14415,7 +14438,7 @@
       ],
       "status": "active",
       "doh_url": "https://dns1.techniverse.net/dns-query",
-      "description": "DoH server provided by CleverAdmin",
+      "description": "DoH server provided by cleveradmin",
       "hostname": "dns1.techniverse.net",
       "port": 443,
       "path": "/dns-query"
@@ -14438,7 +14461,7 @@
       ],
       "status": "active",
       "doh_url": "https://mozilla.cloudflare-dns.com/dns-query",
-      "description": "DoH server provided by Cloudflare",
+      "description": "DoH server provided by cloudflare",
       "hostname": "mozilla.cloudflare-dns.com",
       "port": 443,
       "path": "/dns-query"
@@ -14461,7 +14484,7 @@
       ],
       "status": "active",
       "doh_url": "https://security.cloudflare-dns.com/dns-query",
-      "description": "DoH server provided by Cloudflare",
+      "description": "DoH server provided by cloudflare",
       "hostname": "security.cloudflare-dns.com",
       "port": 443,
       "path": "/dns-query"
@@ -14484,7 +14507,7 @@
       ],
       "status": "active",
       "doh_url": "https://family.cloudflare-dns.com/dns-query",
-      "description": "DoH server provided by Cloudflare",
+      "description": "DoH server provided by cloudflare",
       "hostname": "family.cloudflare-dns.com",
       "port": 443,
       "path": "/dns-query"
@@ -14507,7 +14530,7 @@
       ],
       "status": "active",
       "doh_url": "https://dns64.cloudflare-dns.com/dns-query",
-      "description": "DoH server provided by Cloudflare",
+      "description": "DoH server provided by cloudflare",
       "hostname": "dns64.cloudflare-dns.com",
       "port": 443,
       "path": "/dns-query"
@@ -14536,6 +14559,29 @@
       "path": "/dns-query"
     },
     {
+      "id": "edd9f1cda3642e4375a5ba6d5f11c195",
+      "address": "us.dns.cooldns.one",
+      "type": "DoH",
+      "provider": "cooldns usa",
+      "name": "cooldns usa",
+      "sources": [
+        "curl"
+      ],
+      "categories": [
+        "Standard"
+      ],
+      "protocols": [
+        "DNS",
+        "DoH"
+      ],
+      "status": "active",
+      "doh_url": "https://us.dns.cooldns.one/dns-query",
+      "description": "DoH server provided by cooldns usa",
+      "hostname": "us.dns.cooldns.one",
+      "port": 443,
+      "path": "/dns-query"
+    },
+    {
       "id": "d8cd1a949c309d6945df72de1e2cfd12",
       "address": "dns.cooldns.one",
       "type": "DoH",
@@ -14559,29 +14605,6 @@
       "path": "/dns-query"
     },
     {
-      "id": "edd9f1cda3642e4375a5ba6d5f11c195",
-      "address": "us.dns.cooldns.one",
-      "type": "DoH",
-      "provider": "cooldns usa",
-      "name": "cooldns usa",
-      "sources": [
-        "curl"
-      ],
-      "categories": [
-        "Standard"
-      ],
-      "protocols": [
-        "DNS",
-        "DoH"
-      ],
-      "status": "active",
-      "doh_url": "https://us.dns.cooldns.one/dns-query",
-      "description": "DoH server provided by cooldns USA",
-      "hostname": "us.dns.cooldns.one",
-      "port": 443,
-      "path": "/dns-query"
-    },
-    {
       "id": "97dcb3badfa3acd3180c5d08e5d47198",
       "address": "dns.cynthialabs.net",
       "type": "DoH",
@@ -14599,7 +14622,7 @@
       ],
       "status": "active",
       "doh_url": "https://dns.cynthialabs.net/dns-query",
-      "description": "DoH server provided by CynthiaLabs",
+      "description": "DoH server provided by cynthialabs",
       "hostname": "dns.cynthialabs.net",
       "port": 443,
       "path": "/dns-query"
@@ -14624,6 +14647,50 @@
       "dot": "cz.nic",
       "description": "DoT server provided by ❌",
       "hostname": "cz.nic"
+    },
+    {
+      "id": "73b3106c01a70f49a28fc79468fce20a",
+      "address": "dns.d94.xyz",
+      "type": "DoH",
+      "provider": "❌",
+      "name": "❌",
+      "sources": [
+        "curl"
+      ],
+      "categories": [
+        "Standard"
+      ],
+      "protocols": [
+        "DNS",
+        "DoH"
+      ],
+      "status": "active",
+      "doh_url": "https://dns.d94.xyz/dns-query",
+      "description": "DoH server provided by ❌",
+      "hostname": "dns.d94.xyz",
+      "port": 443,
+      "path": "/dns-query"
+    },
+    {
+      "id": "0a4bcfa91c75ed3fb277f90d01076237",
+      "address": "d94.xyz",
+      "type": "DoT",
+      "provider": "❌",
+      "name": "❌",
+      "sources": [
+        "curl"
+      ],
+      "categories": [
+        "Standard"
+      ],
+      "protocols": [
+        "DNS",
+        "DoT"
+      ],
+      "status": "active",
+      "dot": "d94.xyz",
+      "description": "DoT server provided by ❌",
+      "hostname": "d94.xyz"
     },
     {
       "id": "b983321c86a90eaf7a9d312e54678a49",
@@ -14737,6 +14804,75 @@
       "hostname": "disconnect.app"
     },
     {
+      "id": "636f074005617a3415b84637eb7c0bab",
+      "address": "japan.dnsovertor.cc",
+      "type": "DoH",
+      "provider": "over tor",
+      "name": "over tor",
+      "sources": [
+        "curl"
+      ],
+      "categories": [
+        "Standard"
+      ],
+      "protocols": [
+        "DNS",
+        "DoH"
+      ],
+      "status": "active",
+      "doh_url": "https://japan.dnsovertor.cc/dns-query",
+      "description": "DoH server provided by over tor",
+      "hostname": "japan.dnsovertor.cc",
+      "port": 443,
+      "path": "/dns-query"
+    },
+    {
+      "id": "a3f760dfe34394974158c9b0e609a6bf",
+      "address": "chuncheon.dnsovertor.cc",
+      "type": "DoH",
+      "provider": "over tor",
+      "name": "over tor",
+      "sources": [
+        "curl"
+      ],
+      "categories": [
+        "Standard"
+      ],
+      "protocols": [
+        "DNS",
+        "DoH"
+      ],
+      "status": "active",
+      "doh_url": "https://chuncheon.dnsovertor.cc/dns-query",
+      "description": "DoH server provided by over tor",
+      "hostname": "chuncheon.dnsovertor.cc",
+      "port": 443,
+      "path": "/dns-query"
+    },
+    {
+      "id": "73846fe8d9b525b78998273cb2e3f80e",
+      "address": "seoul.dnsovertor.cc",
+      "type": "DoH",
+      "provider": "over tor",
+      "name": "over tor",
+      "sources": [
+        "curl"
+      ],
+      "categories": [
+        "Standard"
+      ],
+      "protocols": [
+        "DNS",
+        "DoH"
+      ],
+      "status": "active",
+      "doh_url": "https://seoul.dnsovertor.cc/dns-query",
+      "description": "DoH server provided by over tor",
+      "hostname": "seoul.dnsovertor.cc",
+      "port": 443,
+      "path": "/dns-query"
+    },
+    {
       "id": "25e205b28497f9c2198bfece119a3c2e",
       "address": "dns.digitalsize.net",
       "type": "DoT",
@@ -14756,29 +14892,6 @@
       "dot": "dns.digitalsize.net",
       "description": "DoT server provided by ❌",
       "hostname": "dns.digitalsize.net"
-    },
-    {
-      "id": "b3c1a610fa80d1615f592ad982229584",
-      "address": "dns.dnsguard.pub",
-      "type": "DoH",
-      "provider": "dnsguard",
-      "name": "dnsguard",
-      "sources": [
-        "curl"
-      ],
-      "categories": [
-        "Standard"
-      ],
-      "protocols": [
-        "DNS",
-        "DoH"
-      ],
-      "status": "active",
-      "doh_url": "https://dns.dnsguard.pub/dns-query",
-      "description": "DoH server provided by DNSGuard",
-      "hostname": "dns.dnsguard.pub",
-      "port": 443,
-      "path": "/dns-query"
     },
     {
       "id": "3271b5e9183a31294718bf7a586a2d2a",
@@ -14842,7 +14955,7 @@
       ],
       "status": "active",
       "doh_url": "https://child.joindns4.eu/dns-query",
-      "description": "DoH server provided by DNS4EU",
+      "description": "DoH server provided by dns4eu",
       "hostname": "child.joindns4.eu",
       "port": 443,
       "path": "/dns-query"
@@ -14865,7 +14978,7 @@
       ],
       "status": "active",
       "doh_url": "https://noads.joindns4.eu/dns-query",
-      "description": "DoH server provided by DNS4EU",
+      "description": "DoH server provided by dns4eu",
       "hostname": "noads.joindns4.eu",
       "port": 443,
       "path": "/dns-query"
@@ -14888,10 +15001,54 @@
       ],
       "status": "active",
       "doh_url": "https://child-noads.joindns4.eu/dns-query",
-      "description": "DoH server provided by DNS4EU",
+      "description": "DoH server provided by dns4eu",
       "hostname": "child-noads.joindns4.eu",
       "port": 443,
       "path": "/dns-query"
+    },
+    {
+      "id": "4bafd1e683d79b33e14265d9a7717189",
+      "address": "dnsdoh.art",
+      "type": "DoH",
+      "provider": "dnsdoh",
+      "name": "dnsdoh",
+      "sources": [
+        "curl"
+      ],
+      "categories": [
+        "Standard"
+      ],
+      "protocols": [
+        "DNS",
+        "DoH"
+      ],
+      "status": "active",
+      "doh_url": "https://dnsdoh.art/dns-query",
+      "description": "DoH server provided by dnsdoh",
+      "hostname": "dnsdoh.art",
+      "port": 443,
+      "path": "/dns-query"
+    },
+    {
+      "id": "7b6b48b2026c775b3a70042156e1ca8d",
+      "address": "194.180.189.33",
+      "type": "IPv4",
+      "provider": "dnsdoh",
+      "name": "dnsdoh",
+      "sources": [
+        "curl"
+      ],
+      "categories": [
+        "Standard"
+      ],
+      "protocols": [
+        "DNS",
+        "DoT"
+      ],
+      "status": "active",
+      "dot": "194.180.189.33",
+      "description": "DoT server provided by dnsdoh",
+      "hostname": "194.180.189.33"
     },
     {
       "id": "0fff9692c02a38a37c7fc6cd62986cde",
@@ -14961,6 +15118,29 @@
       "hostname": "dnsforge.de"
     },
     {
+      "id": "b3c1a610fa80d1615f592ad982229584",
+      "address": "dns.dnsguard.pub",
+      "type": "DoH",
+      "provider": "dnsguard",
+      "name": "dnsguard",
+      "sources": [
+        "curl"
+      ],
+      "categories": [
+        "Standard"
+      ],
+      "protocols": [
+        "DNS",
+        "DoH"
+      ],
+      "status": "active",
+      "doh_url": "https://dns.dnsguard.pub/dns-query",
+      "description": "DoH server provided by dnsguard",
+      "hostname": "dns.dnsguard.pub",
+      "port": 443,
+      "path": "/dns-query"
+    },
+    {
       "id": "36292d1cfadeac408cdb0a9774bc2d24",
       "address": "dnshome.de",
       "type": "DoT",
@@ -15003,119 +15183,6 @@
       "hostname": "dnslow.me"
     },
     {
-      "id": "636f074005617a3415b84637eb7c0bab",
-      "address": "japan.dnsovertor.cc",
-      "type": "DoH",
-      "provider": "over tor",
-      "name": "over tor",
-      "sources": [
-        "curl"
-      ],
-      "categories": [
-        "Standard"
-      ],
-      "protocols": [
-        "DNS",
-        "DoH"
-      ],
-      "status": "active",
-      "doh_url": "https://japan.dnsovertor.cc/dns-query",
-      "description": "DoH server provided by over Tor",
-      "hostname": "japan.dnsovertor.cc",
-      "port": 443,
-      "path": "/dns-query"
-    },
-    {
-      "id": "a3f760dfe34394974158c9b0e609a6bf",
-      "address": "chuncheon.dnsovertor.cc",
-      "type": "DoH",
-      "provider": "over tor",
-      "name": "over tor",
-      "sources": [
-        "curl"
-      ],
-      "categories": [
-        "Standard"
-      ],
-      "protocols": [
-        "DNS",
-        "DoH"
-      ],
-      "status": "active",
-      "doh_url": "https://chuncheon.dnsovertor.cc/dns-query",
-      "description": "DoH server provided by over Tor",
-      "hostname": "chuncheon.dnsovertor.cc",
-      "port": 443,
-      "path": "/dns-query"
-    },
-    {
-      "id": "73846fe8d9b525b78998273cb2e3f80e",
-      "address": "seoul.dnsovertor.cc",
-      "type": "DoH",
-      "provider": "over tor",
-      "name": "over tor",
-      "sources": [
-        "curl"
-      ],
-      "categories": [
-        "Standard"
-      ],
-      "protocols": [
-        "DNS",
-        "DoH"
-      ],
-      "status": "active",
-      "doh_url": "https://seoul.dnsovertor.cc/dns-query",
-      "description": "DoH server provided by over Tor",
-      "hostname": "seoul.dnsovertor.cc",
-      "port": 443,
-      "path": "/dns-query"
-    },
-    {
-      "id": "4bafd1e683d79b33e14265d9a7717189",
-      "address": "dnsdoh.art",
-      "type": "DoH",
-      "provider": "dnsdoh",
-      "name": "dnsdoh",
-      "sources": [
-        "curl"
-      ],
-      "categories": [
-        "Standard"
-      ],
-      "protocols": [
-        "DNS",
-        "DoH"
-      ],
-      "status": "active",
-      "doh_url": "https://dnsdoh.art/dns-query",
-      "description": "DoH server provided by DNSDOH",
-      "hostname": "dnsdoh.art",
-      "port": 443,
-      "path": "/dns-query"
-    },
-    {
-      "id": "7b6b48b2026c775b3a70042156e1ca8d",
-      "address": "194.180.189.33",
-      "type": "IPv4",
-      "provider": "dnsdoh",
-      "name": "dnsdoh",
-      "sources": [
-        "curl"
-      ],
-      "categories": [
-        "Standard"
-      ],
-      "protocols": [
-        "DNS",
-        "DoT"
-      ],
-      "status": "active",
-      "dot": "194.180.189.33",
-      "description": "DoT server provided by DNSDOH",
-      "hostname": "194.180.189.33"
-    },
-    {
       "id": "0a4e951f7b88be67a574bbe634ae1ab2",
       "address": "dns.pub",
       "type": "DoH",
@@ -15133,7 +15200,7 @@
       ],
       "status": "active",
       "doh_url": "https://dns.pub/dns-query",
-      "description": "DoH server provided by DNSPod",
+      "description": "DoH server provided by dnspod",
       "hostname": "dns.pub",
       "port": 443,
       "path": "/dns-query"
@@ -15535,50 +15602,6 @@
       "hostname": "hre.de"
     },
     {
-      "id": "73b3106c01a70f49a28fc79468fce20a",
-      "address": "dns.d94.xyz",
-      "type": "DoH",
-      "provider": "❌",
-      "name": "❌",
-      "sources": [
-        "curl"
-      ],
-      "categories": [
-        "Standard"
-      ],
-      "protocols": [
-        "DNS",
-        "DoH"
-      ],
-      "status": "active",
-      "doh_url": "https://dns.d94.xyz/dns-query",
-      "description": "DoH server provided by ❌",
-      "hostname": "dns.d94.xyz",
-      "port": 443,
-      "path": "/dns-query"
-    },
-    {
-      "id": "0a4bcfa91c75ed3fb277f90d01076237",
-      "address": "d94.xyz",
-      "type": "DoT",
-      "provider": "❌",
-      "name": "❌",
-      "sources": [
-        "curl"
-      ],
-      "categories": [
-        "Standard"
-      ],
-      "protocols": [
-        "DNS",
-        "DoT"
-      ],
-      "status": "active",
-      "dot": "d94.xyz",
-      "description": "DoT server provided by ❌",
-      "hostname": "d94.xyz"
-    },
-    {
       "id": "c00a6acd5b29503f16f34c46e8c4f162",
       "address": "dns.easyhns.com",
       "type": "DoH",
@@ -15596,7 +15619,7 @@
       ],
       "status": "active",
       "doh_url": "https://dns.easyhns.com/dns-query",
-      "description": "DoH server provided by Easy HNS",
+      "description": "DoH server provided by easy hns",
       "hostname": "dns.easyhns.com",
       "port": 443,
       "path": "/dns-query"
@@ -15619,7 +15642,7 @@
       ],
       "status": "active",
       "doh_url": "https://dns.ekinao.com/dns-query",
-      "description": "DoH server provided by Ekinao",
+      "description": "DoH server provided by ekinao",
       "hostname": "dns.ekinao.com",
       "port": 443,
       "path": "/dns-query"
@@ -15642,7 +15665,7 @@
       ],
       "status": "active",
       "doh_url": "https://dns.elemental.software/dns-query",
-      "description": "DoH server provided by Elemental Software",
+      "description": "DoH server provided by elemental software",
       "hostname": "dns.elemental.software",
       "port": 443,
       "path": "/dns-query"
@@ -15885,7 +15908,7 @@
       ],
       "status": "active",
       "doh_url": "https://ns0.fdn.fr/dns-query",
-      "description": "DoH server provided by FDN - French Data Network",
+      "description": "DoH server provided by fdn - french data network",
       "hostname": "ns0.fdn.fr",
       "port": 443,
       "path": "/dns-query"
@@ -15908,7 +15931,7 @@
       ],
       "status": "active",
       "doh_url": "https://doh.li/dns-query",
-      "description": "DoH server provided by Feroz",
+      "description": "DoH server provided by feroz",
       "hostname": "doh.li",
       "port": 443,
       "path": "/dns-query"
@@ -15996,7 +16019,7 @@
       ],
       "status": "active",
       "doh_url": "https://doh.applied-privacy.net/query",
-      "description": "DoH server provided by Foundation for Applied Privacy",
+      "description": "DoH server provided by foundation for applied privacy",
       "hostname": "doh.applied-privacy.net",
       "port": 443,
       "path": "/query"
@@ -16019,7 +16042,7 @@
       ],
       "status": "active",
       "doh_url": "https://dns.furrix.zone/dns-query",
-      "description": "DoH server provided by FurrIX vIX",
+      "description": "DoH server provided by furrix vix",
       "hostname": "dns.furrix.zone",
       "port": 443,
       "path": "/dns-query"
@@ -16042,7 +16065,7 @@
       ],
       "status": "active",
       "doh_url": "https://doh.futa.gg/dns-query",
-      "description": "DoH server provided by FutaDNS",
+      "description": "DoH server provided by futadns",
       "hostname": "doh.futa.gg",
       "port": 443,
       "path": "/dns-query"
@@ -16065,7 +16088,7 @@
       ],
       "status": "active",
       "dot": "dot.futa.gg",
-      "description": "DoT server provided by FutaDNS",
+      "description": "DoT server provided by futadns",
       "hostname": "dot.futa.gg"
     },
     {
@@ -16086,7 +16109,7 @@
       ],
       "status": "active",
       "doh_url": "https://dns.gamban.com/dns-query",
-      "description": "DoH server provided by Gamban",
+      "description": "DoH server provided by gamban",
       "hostname": "dns.gamban.com",
       "port": 443,
       "path": "/dns-query"
@@ -16109,7 +16132,7 @@
       ],
       "status": "active",
       "doh_url": "https://dns.google/dns-query",
-      "description": "DoH server provided by Google",
+      "description": "DoH server provided by google",
       "hostname": "dns.google",
       "port": 443,
       "path": "/dns-query"
@@ -16132,7 +16155,7 @@
       ],
       "status": "active",
       "doh_url": "https://dns64.dns.google/dns-query",
-      "description": "DoH server provided by Google",
+      "description": "DoH server provided by google",
       "hostname": "dns64.dns.google",
       "port": 443,
       "path": "/dns-query"
@@ -16155,7 +16178,7 @@
       ],
       "status": "active",
       "doh_url": "https://8888.google/dns-query",
-      "description": "DoH server provided by Google",
+      "description": "DoH server provided by google",
       "hostname": "8888.google",
       "port": 443,
       "path": "/dns-query"
@@ -16178,7 +16201,7 @@
       ],
       "status": "active",
       "doh_url": "https://dns.guard.io/dns-query",
-      "description": "DoH server provided by Guardio",
+      "description": "DoH server provided by guardio",
       "hostname": "dns.guard.io",
       "port": 443,
       "path": "/dns-query"
@@ -16201,7 +16224,7 @@
       ],
       "status": "active",
       "doh_url": "https://secure.hafnova.com/dns-query",
-      "description": "DoH server provided by Hafnova",
+      "description": "DoH server provided by hafnova",
       "hostname": "secure.hafnova.com",
       "port": 443,
       "path": "/dns-query"
@@ -16224,7 +16247,7 @@
       ],
       "status": "active",
       "doh_url": "https://root.hagezi.org/dns-query",
-      "description": "DoH server provided by HaGeZi",
+      "description": "DoH server provided by hagezi",
       "hostname": "root.hagezi.org",
       "port": 443,
       "path": "/dns-query"
@@ -16247,7 +16270,7 @@
       ],
       "status": "active",
       "doh_url": "https://wurzn.hagezi.org/dns-query",
-      "description": "DoH server provided by HaGeZi",
+      "description": "DoH server provided by hagezi",
       "hostname": "wurzn.hagezi.org",
       "port": 443,
       "path": "/dns-query"
@@ -16270,7 +16293,7 @@
       ],
       "status": "active",
       "doh_url": "https://juuri.hagezi.org/dns-query",
-      "description": "DoH server provided by HaGeZi",
+      "description": "DoH server provided by hagezi",
       "hostname": "juuri.hagezi.org",
       "port": 443,
       "path": "/dns-query"
@@ -16293,7 +16316,7 @@
       ],
       "status": "active",
       "doh_url": "https://ctif.hagezi.org/dns-query",
-      "description": "DoH server provided by HaGeZi",
+      "description": "DoH server provided by hagezi",
       "hostname": "ctif.hagezi.org",
       "port": 443,
       "path": "/dns-query"
@@ -16316,7 +16339,7 @@
       ],
       "status": "active",
       "doh_url": "https://dns.haka.se/dns-query",
-      "description": "DoH server provided by Hakase",
+      "description": "DoH server provided by hakase",
       "hostname": "dns.haka.se",
       "port": 443,
       "path": "/dns-query"
@@ -16339,7 +16362,7 @@
       ],
       "status": "active",
       "doh_url": "https://doth.huque.com/dns-query",
-      "description": "DoH server provided by Huque",
+      "description": "DoH server provided by huque",
       "hostname": "doth.huque.com",
       "port": 443,
       "path": "/dns-query"
@@ -16362,7 +16385,7 @@
       ],
       "status": "active",
       "doh_url": "https://dns1.in-berlin.de/dns-query",
-      "description": "DoH server provided by In-Berlin",
+      "description": "DoH server provided by in-berlin",
       "hostname": "dns1.in-berlin.de",
       "port": 443,
       "path": "/dns-query"
@@ -16385,7 +16408,7 @@
       ],
       "status": "active",
       "doh_url": "https://dns2.in-berlin.de/dns-query",
-      "description": "DoH server provided by In-Berlin",
+      "description": "DoH server provided by in-berlin",
       "hostname": "dns2.in-berlin.de",
       "port": 443,
       "path": "/dns-query"
@@ -16408,7 +16431,7 @@
       ],
       "status": "active",
       "doh_url": "https://dns.inforlogia.com/dns-query",
-      "description": "DoH server provided by Inforlogia",
+      "description": "DoH server provided by inforlogia",
       "hostname": "dns.inforlogia.com",
       "port": 443,
       "path": "/dns-query"
@@ -16475,7 +16498,7 @@
       ],
       "status": "active",
       "doh_url": "https://dns.kernel-error.de/dns-query",
-      "description": "DoH server provided by Kernel Error",
+      "description": "DoH server provided by kernel error",
       "hostname": "dns.kernel-error.de",
       "port": 443,
       "path": "/dns-query"
@@ -16521,7 +16544,7 @@
       ],
       "status": "active",
       "doh_url": "https://dns.koala.us.to/dns-query",
-      "description": "DoH server provided by Koala",
+      "description": "DoH server provided by koala",
       "hostname": "dns.koala.us.to",
       "port": 443,
       "path": "/dns-query"
@@ -16544,7 +16567,7 @@
       ],
       "status": "active",
       "doh_url": "https://dns.kosan.moe/dns-query",
-      "description": "DoH server provided by Kosan",
+      "description": "DoH server provided by kosan",
       "hostname": "dns.kosan.moe",
       "port": 443,
       "path": "/dns-query"
@@ -16592,6 +16615,50 @@
       "dot": "krctech.dev",
       "description": "DoT server provided by ❌",
       "hostname": "krctech.dev"
+    },
+    {
+      "id": "4baf48ce956af54cf2772f67c62d4073",
+      "address": "dns.l337.site",
+      "type": "DoH",
+      "provider": "❌",
+      "name": "❌",
+      "sources": [
+        "curl"
+      ],
+      "categories": [
+        "Standard"
+      ],
+      "protocols": [
+        "DNS",
+        "DoH"
+      ],
+      "status": "active",
+      "doh_url": "https://dns.l337.site/dns-query",
+      "description": "DoH server provided by ❌",
+      "hostname": "dns.l337.site",
+      "port": 443,
+      "path": "/dns-query"
+    },
+    {
+      "id": "0f0b1549d3ae7072f6433b1315e94819",
+      "address": "l337.site",
+      "type": "DoT",
+      "provider": "❌",
+      "name": "❌",
+      "sources": [
+        "curl"
+      ],
+      "categories": [
+        "Standard"
+      ],
+      "protocols": [
+        "DNS",
+        "DoT"
+      ],
+      "status": "active",
+      "dot": "l337.site",
+      "description": "DoT server provided by ❌",
+      "hostname": "l337.site"
     },
     {
       "id": "9e442695d01197d0d5ad034cb41d492d",
@@ -16676,7 +16743,7 @@
       ],
       "status": "active",
       "doh_url": "https://dns.lobbygod.com/dns-query",
-      "description": "DoH server provided by LobbyGod",
+      "description": "DoH server provided by lobbygod",
       "hostname": "dns.lobbygod.com",
       "port": 443,
       "path": "/dns-query"
@@ -16699,54 +16766,10 @@
       ],
       "status": "active",
       "doh_url": "https://dns.luma-medien.com/dns-query",
-      "description": "DoH server provided by LuMa Medien",
+      "description": "DoH server provided by luma medien",
       "hostname": "dns.luma-medien.com",
       "port": 443,
       "path": "/dns-query"
-    },
-    {
-      "id": "4baf48ce956af54cf2772f67c62d4073",
-      "address": "dns.l337.site",
-      "type": "DoH",
-      "provider": "❌",
-      "name": "❌",
-      "sources": [
-        "curl"
-      ],
-      "categories": [
-        "Standard"
-      ],
-      "protocols": [
-        "DNS",
-        "DoH"
-      ],
-      "status": "active",
-      "doh_url": "https://dns.l337.site/dns-query",
-      "description": "DoH server provided by ❌",
-      "hostname": "dns.l337.site",
-      "port": 443,
-      "path": "/dns-query"
-    },
-    {
-      "id": "0f0b1549d3ae7072f6433b1315e94819",
-      "address": "l337.site",
-      "type": "DoT",
-      "provider": "❌",
-      "name": "❌",
-      "sources": [
-        "curl"
-      ],
-      "categories": [
-        "Standard"
-      ],
-      "protocols": [
-        "DNS",
-        "DoT"
-      ],
-      "status": "active",
-      "dot": "l337.site",
-      "description": "DoT server provided by ❌",
-      "hostname": "l337.site"
     },
     {
       "id": "8ae6d6e517c3346f5ed43f1ce3e52831",
@@ -16810,7 +16833,7 @@
       ],
       "status": "active",
       "doh_url": "https://masters-of-cloud.de/dns-query",
-      "description": "DoH server provided by Masters of Cloud",
+      "description": "DoH server provided by masters of cloud",
       "hostname": "masters-of-cloud.de",
       "port": 443,
       "path": "/dns-query"
@@ -16877,7 +16900,7 @@
       ],
       "status": "active",
       "doh_url": "https://dns.mayx.eu.org/dns-query",
-      "description": "DoH server provided by Mayx",
+      "description": "DoH server provided by mayx",
       "hostname": "dns.mayx.eu.org",
       "port": 443,
       "path": "/dns-query"
@@ -16971,6 +16994,50 @@
       "hostname": "mmmalia.com"
     },
     {
+      "id": "607e50d8543a75c5a8fb2e49813e397f",
+      "address": "freedom.mydns.network",
+      "type": "DoH",
+      "provider": "❌",
+      "name": "❌",
+      "sources": [
+        "curl"
+      ],
+      "categories": [
+        "Standard"
+      ],
+      "protocols": [
+        "DNS",
+        "DoH"
+      ],
+      "status": "active",
+      "doh_url": "https://freedom.mydns.network/dns-query",
+      "description": "DoH server provided by ❌",
+      "hostname": "freedom.mydns.network",
+      "port": 443,
+      "path": "/dns-query"
+    },
+    {
+      "id": "d8de46f903a76d33ce24555ae671e47e",
+      "address": "mydns.network",
+      "type": "DoT",
+      "provider": "❌",
+      "name": "❌",
+      "sources": [
+        "curl"
+      ],
+      "categories": [
+        "Standard"
+      ],
+      "protocols": [
+        "DNS",
+        "DoT"
+      ],
+      "status": "active",
+      "dot": "mydns.network",
+      "description": "DoT server provided by ❌",
+      "hostname": "mydns.network"
+    },
+    {
       "id": "a4d5636d8a343c234e2f39b676993673",
       "address": "paranoia.mydns.network",
       "type": "DoH",
@@ -17040,50 +17107,6 @@
       "path": "/dns-query"
     },
     {
-      "id": "d8de46f903a76d33ce24555ae671e47e",
-      "address": "mydns.network",
-      "type": "DoT",
-      "provider": "❌",
-      "name": "❌",
-      "sources": [
-        "curl"
-      ],
-      "categories": [
-        "Standard"
-      ],
-      "protocols": [
-        "DNS",
-        "DoT"
-      ],
-      "status": "active",
-      "dot": "mydns.network",
-      "description": "DoT server provided by ❌",
-      "hostname": "mydns.network"
-    },
-    {
-      "id": "607e50d8543a75c5a8fb2e49813e397f",
-      "address": "freedom.mydns.network",
-      "type": "DoH",
-      "provider": "❌",
-      "name": "❌",
-      "sources": [
-        "curl"
-      ],
-      "categories": [
-        "Standard"
-      ],
-      "protocols": [
-        "DNS",
-        "DoH"
-      ],
-      "status": "active",
-      "doh_url": "https://freedom.mydns.network/dns-query",
-      "description": "DoH server provided by ❌",
-      "hostname": "freedom.mydns.network",
-      "port": 443,
-      "path": "/dns-query"
-    },
-    {
       "id": "d24df0b3f0e7ae8380ab1de43aa15a4c",
       "address": "dns.mzjtechnology.com",
       "type": "DoH",
@@ -17101,7 +17124,7 @@
       ],
       "status": "active",
       "doh_url": "https://dns.mzjtechnology.com/dns-query",
-      "description": "DoH server provided by MZJ Technology",
+      "description": "DoH server provided by mzj technology",
       "hostname": "dns.mzjtechnology.com",
       "port": 443,
       "path": "/dns-query"
@@ -17350,7 +17373,7 @@
       ],
       "status": "active",
       "doh_url": "https://dns.nextdns.io/dns-query",
-      "description": "DoH server provided by NextDNS",
+      "description": "DoH server provided by nextdns",
       "hostname": "dns.nextdns.io",
       "port": 443,
       "path": "/dns-query"
@@ -17373,7 +17396,7 @@
       ],
       "status": "active",
       "doh_url": "https://dns.nick-slowinski.de/dns-query",
-      "description": "DoH server provided by Nick Slowinski",
+      "description": "DoH server provided by nick slowinski",
       "hostname": "dns.nick-slowinski.de",
       "port": 443,
       "path": "/dns-query"
@@ -17396,7 +17419,7 @@
       ],
       "status": "active",
       "doh_url": "https://doh-dilution-to-upstreams-adguardhome.nicolas-dorriere.fr/dns-query",
-      "description": "DoH server provided by Nicolas Dorriere",
+      "description": "DoH server provided by nicolas dorriere",
       "hostname": "doh-dilution-to-upstreams-adguardhome.nicolas-dorriere.fr",
       "port": 443,
       "path": "/dns-query"
@@ -17486,7 +17509,7 @@
       ],
       "status": "active",
       "doh_url": "https://dns.omada.cafe/dns-query",
-      "description": "DoH server provided by Omada",
+      "description": "DoH server provided by omada",
       "hostname": "dns.omada.cafe",
       "port": 443,
       "path": "/dns-query"
@@ -17553,7 +17576,7 @@
       ],
       "status": "active",
       "doh_url": "https://ag.apollohct.com/dns-query",
-      "description": "DoH server provided by OpenLoop",
+      "description": "DoH server provided by openloop",
       "hostname": "ag.apollohct.com",
       "port": 443,
       "path": "/dns-query"
@@ -17576,7 +17599,7 @@
       ],
       "status": "active",
       "doh_url": "https://dns.paesa.es/dns-query",
-      "description": "DoH server provided by PaesaDNS",
+      "description": "DoH server provided by paesadns",
       "hostname": "dns.paesa.es",
       "port": 443,
       "path": "/dns-query"
@@ -17599,7 +17622,7 @@
       ],
       "status": "active",
       "doh_url": "https://dns.paulo.nom.za/dns-query",
-      "description": "DoH server provided by Paulo",
+      "description": "DoH server provided by paulo",
       "hostname": "dns.paulo.nom.za",
       "port": 443,
       "path": "/dns-query"
@@ -17622,7 +17645,7 @@
       ],
       "status": "active",
       "doh_url": "https://dns.decky.eu/dns-query",
-      "description": "DoH server provided by Pavol Decky",
+      "description": "DoH server provided by pavol decky",
       "hostname": "dns.decky.eu",
       "port": 443,
       "path": "/dns-query"
@@ -17668,7 +17691,7 @@
       ],
       "status": "active",
       "doh_url": "https://privacy.plumedns.com/dns-query",
-      "description": "DoH server provided by PlumeDNS",
+      "description": "DoH server provided by plumedns",
       "hostname": "privacy.plumedns.com",
       "port": 443,
       "path": "/dns-query"
@@ -17691,7 +17714,7 @@
       ],
       "status": "active",
       "doh_url": "https://dns.practicallyunhackable.com/dns-query",
-      "description": "DoH server provided by Practically Unhackable",
+      "description": "DoH server provided by practically unhackable",
       "hostname": "dns.practicallyunhackable.com",
       "port": 443,
       "path": "/dns-query"
@@ -17741,6 +17764,27 @@
       "hostname": "dns.seby.io"
     },
     {
+      "id": "12c37e44ad347dc6eaaecea24ba563f5",
+      "address": "9.9.9.10",
+      "type": "IPv4",
+      "provider": "quad9 no filter",
+      "name": "quad9 no filter",
+      "sources": [
+        "curl"
+      ],
+      "categories": [
+        "Unfiltered"
+      ],
+      "protocols": [
+        "DNS",
+        "DoT"
+      ],
+      "status": "active",
+      "dot": "9.9.9.10",
+      "description": "DoT server provided by quad9 no filter",
+      "hostname": "9.9.9.10"
+    },
+    {
       "id": "36a8ad8fa78c15f5995ff4e21e453738",
       "address": "dns.quad9.net",
       "type": "DoH",
@@ -17758,7 +17802,7 @@
       ],
       "status": "active",
       "doh_url": "https://dns.quad9.net/dns-query",
-      "description": "DoH server provided by Quad9",
+      "description": "DoH server provided by quad9",
       "hostname": "dns.quad9.net",
       "port": 443,
       "path": "/dns-query"
@@ -17781,7 +17825,7 @@
       ],
       "status": "active",
       "dot": "9.9.9.9",
-      "description": "DoT server provided by Quad9",
+      "description": "DoT server provided by quad9",
       "hostname": "9.9.9.9"
     },
     {
@@ -17802,7 +17846,7 @@
       ],
       "status": "active",
       "dot": "9.9.9.11",
-      "description": "DoT server provided by Quad9",
+      "description": "DoT server provided by quad9",
       "hostname": "9.9.9.11"
     },
     {
@@ -17823,7 +17867,7 @@
       ],
       "status": "active",
       "dot": "9.9.9.12",
-      "description": "DoT server provided by Quad9",
+      "description": "DoT server provided by quad9",
       "hostname": "9.9.9.12"
     },
     {
@@ -17844,7 +17888,7 @@
       ],
       "status": "active",
       "dot": "dns9.quad9.net",
-      "description": "DoT server provided by Quad9",
+      "description": "DoT server provided by quad9",
       "hostname": "dns9.quad9.net"
     },
     {
@@ -17865,29 +17909,8 @@
       ],
       "status": "active",
       "dot": "dns.quad9.net",
-      "description": "DoT server provided by Quad9",
+      "description": "DoT server provided by quad9",
       "hostname": "dns.quad9.net"
-    },
-    {
-      "id": "12c37e44ad347dc6eaaecea24ba563f5",
-      "address": "9.9.9.10",
-      "type": "IPv4",
-      "provider": "quad9 no filter",
-      "name": "quad9 no filter",
-      "sources": [
-        "curl"
-      ],
-      "categories": [
-        "Unfiltered"
-      ],
-      "protocols": [
-        "DNS",
-        "DoT"
-      ],
-      "status": "active",
-      "dot": "9.9.9.10",
-      "description": "DoT server provided by Quad9 No Filter",
-      "hostname": "9.9.9.10"
     },
     {
       "id": "da30ae830be6369a22cdab4a153d35b3",
@@ -17907,7 +17930,7 @@
       ],
       "status": "active",
       "doh_url": "https://dns.quiet.rocks/dns-query",
-      "description": "DoH server provided by Quiet Rocks",
+      "description": "DoH server provided by quiet rocks",
       "hostname": "dns.quiet.rocks",
       "port": 443,
       "path": "/dns-query"
@@ -17930,7 +17953,7 @@
       ],
       "status": "active",
       "doh_url": "https://dog.dns.qwer.pw/dns-query",
-      "description": "DoH server provided by QWER",
+      "description": "DoH server provided by qwer",
       "hostname": "dog.dns.qwer.pw",
       "port": 443,
       "path": "/dns-query"
@@ -17953,7 +17976,7 @@
       ],
       "status": "active",
       "doh_url": "https://tiger.dns.qwer.pw/dns-query",
-      "description": "DoH server provided by QWER",
+      "description": "DoH server provided by qwer",
       "hostname": "tiger.dns.qwer.pw",
       "port": 443,
       "path": "/dns-query"
@@ -18064,7 +18087,7 @@
       ],
       "status": "active",
       "doh_url": "https://dns.retakecs.com/dns-query",
-      "description": "DoH server provided by RetakeCS",
+      "description": "DoH server provided by retakecs",
       "hostname": "dns.retakecs.com",
       "port": 443,
       "path": "/dns-query"
@@ -18175,7 +18198,7 @@
       ],
       "status": "active",
       "doh_url": "https://safeservedns.com/dns-query",
-      "description": "DoH server provided by SafeServe",
+      "description": "DoH server provided by safeserve",
       "hostname": "safeservedns.com",
       "port": 443,
       "path": "/dns-query"
@@ -18418,7 +18441,7 @@
       ],
       "status": "active",
       "doh_url": "https://dns.smartguard.io/dns-query",
-      "description": "DoH server provided by SmartGuard",
+      "description": "DoH server provided by smartguard",
       "hostname": "dns.smartguard.io",
       "port": 443,
       "path": "/dns-query"
@@ -18441,31 +18464,8 @@
       ],
       "status": "active",
       "doh_url": "https://dns.startupstack.tech/dns-query",
-      "description": "DoH server provided by Startup Stack",
+      "description": "DoH server provided by startup stack",
       "hostname": "dns.startupstack.tech",
-      "port": 443,
-      "path": "/dns-query"
-    },
-    {
-      "id": "708014241dbf5ce085a97178fb51bd23",
-      "address": "doh.sz-dns.com",
-      "type": "DoH",
-      "provider": "sz",
-      "name": "sz",
-      "sources": [
-        "curl"
-      ],
-      "categories": [
-        "Standard"
-      ],
-      "protocols": [
-        "DNS",
-        "DoH"
-      ],
-      "status": "active",
-      "doh_url": "https://doh.sz-dns.com/dns-query",
-      "description": "DoH server provided by SZ",
-      "hostname": "doh.sz-dns.com",
       "port": 443,
       "path": "/dns-query"
     },
@@ -18531,7 +18531,7 @@
       ],
       "status": "active",
       "doh_url": "https://resolver.sunet.se/dns-query",
-      "description": "DoH server provided by Sunet",
+      "description": "DoH server provided by sunet",
       "hostname": "resolver.sunet.se",
       "port": 443,
       "path": "/dns-query"
@@ -18554,8 +18554,31 @@
       ],
       "status": "active",
       "doh_url": "https://dns.switch.ch/dns-query",
-      "description": "DoH server provided by Switch",
+      "description": "DoH server provided by switch",
       "hostname": "dns.switch.ch",
+      "port": 443,
+      "path": "/dns-query"
+    },
+    {
+      "id": "708014241dbf5ce085a97178fb51bd23",
+      "address": "doh.sz-dns.com",
+      "type": "DoH",
+      "provider": "sz",
+      "name": "sz",
+      "sources": [
+        "curl"
+      ],
+      "categories": [
+        "Standard"
+      ],
+      "protocols": [
+        "DNS",
+        "DoH"
+      ],
+      "status": "active",
+      "doh_url": "https://doh.sz-dns.com/dns-query",
+      "description": "DoH server provided by sz",
+      "hostname": "doh.sz-dns.com",
       "port": 443,
       "path": "/dns-query"
     },
@@ -18577,8 +18600,31 @@
       ],
       "status": "active",
       "doh_url": "https://dns.telekom.de/dns-query",
-      "description": "DoH server provided by Telekom Deutschland",
+      "description": "DoH server provided by telekom deutschland",
       "hostname": "dns.telekom.de",
+      "port": 443,
+      "path": "/dns-query"
+    },
+    {
+      "id": "1ef545fa6be69cb07343c1c9b91a27ea",
+      "address": "dns.theazizi.ir",
+      "type": "DoH",
+      "provider": "thegreatazizi all",
+      "name": "thegreatazizi all",
+      "sources": [
+        "curl"
+      ],
+      "categories": [
+        "Standard"
+      ],
+      "protocols": [
+        "DNS",
+        "DoH"
+      ],
+      "status": "active",
+      "doh_url": "https://dns.theazizi.ir/dns-query",
+      "description": "DoH server provided by thegreatazizi all",
+      "hostname": "dns.theazizi.ir",
       "port": 443,
       "path": "/dns-query"
     },
@@ -18600,7 +18646,7 @@
       ],
       "status": "active",
       "doh_url": "https://dns.tipsy.coffee/dns-query",
-      "description": "DoH server provided by TipsyCoffee",
+      "description": "DoH server provided by tipsycoffee",
       "hostname": "dns.tipsy.coffee",
       "port": 443,
       "path": "/dns-query"
@@ -18650,29 +18696,6 @@
       "hostname": "tls-data.de"
     },
     {
-      "id": "1ef545fa6be69cb07343c1c9b91a27ea",
-      "address": "dns.theazizi.ir",
-      "type": "DoH",
-      "provider": "thegreatazizi all",
-      "name": "thegreatazizi all",
-      "sources": [
-        "curl"
-      ],
-      "categories": [
-        "Standard"
-      ],
-      "protocols": [
-        "DNS",
-        "DoH"
-      ],
-      "status": "active",
-      "doh_url": "https://dns.theazizi.ir/dns-query",
-      "description": "DoH server provided by TheGreatAzizi All",
-      "hostname": "dns.theazizi.ir",
-      "port": 443,
-      "path": "/dns-query"
-    },
-    {
       "id": "e49c0e26069e9d7ac5e106765673cb6f",
       "address": "xyz01-srv.unrulycitizen.com",
       "type": "DoH",
@@ -18690,7 +18713,7 @@
       ],
       "status": "active",
       "doh_url": "https://xyz01-srv.unrulycitizen.com/dns-query",
-      "description": "DoH server provided by Unruly Citizen",
+      "description": "DoH server provided by unruly citizen",
       "hostname": "xyz01-srv.unrulycitizen.com",
       "port": 443,
       "path": "/dns-query"
@@ -18757,10 +18780,54 @@
       ],
       "status": "active",
       "doh_url": "https://adfree.usableprivacy.net/dns-query",
-      "description": "DoH server provided by Usable Privacy",
+      "description": "DoH server provided by usable privacy",
       "hostname": "adfree.usableprivacy.net",
       "port": 443,
       "path": "/dns-query"
+    },
+    {
+      "id": "e18113d9e4853a3d82feba1c56fce70f",
+      "address": "v.recipes",
+      "type": "DoH",
+      "provider": "❌",
+      "name": "❌",
+      "sources": [
+        "curl"
+      ],
+      "categories": [
+        "Standard"
+      ],
+      "protocols": [
+        "DNS",
+        "DoH"
+      ],
+      "status": "active",
+      "doh_url": "https://v.recipes/dns-query",
+      "description": "DoH server provided by ❌",
+      "hostname": "v.recipes",
+      "port": 443,
+      "path": "/dns-query"
+    },
+    {
+      "id": "68a5c4f57eedb9d728d5cf85c203fe52",
+      "address": "v.recipes",
+      "type": "DoT",
+      "provider": "❌",
+      "name": "❌",
+      "sources": [
+        "curl"
+      ],
+      "categories": [
+        "Standard"
+      ],
+      "protocols": [
+        "DNS",
+        "DoT"
+      ],
+      "status": "active",
+      "dot": "v.recipes",
+      "description": "DoT server provided by ❌",
+      "hostname": "v.recipes"
     },
     {
       "id": "f5a3a33c3e8af7b0ee387be554afcef2",
@@ -18809,50 +18876,6 @@
       "path": "/dns-ecs"
     },
     {
-      "id": "68a5c4f57eedb9d728d5cf85c203fe52",
-      "address": "v.recipes",
-      "type": "DoT",
-      "provider": "❌",
-      "name": "❌",
-      "sources": [
-        "curl"
-      ],
-      "categories": [
-        "Standard"
-      ],
-      "protocols": [
-        "DNS",
-        "DoT"
-      ],
-      "status": "active",
-      "dot": "v.recipes",
-      "description": "DoT server provided by ❌",
-      "hostname": "v.recipes"
-    },
-    {
-      "id": "e18113d9e4853a3d82feba1c56fce70f",
-      "address": "v.recipes",
-      "type": "DoH",
-      "provider": "❌",
-      "name": "❌",
-      "sources": [
-        "curl"
-      ],
-      "categories": [
-        "Standard"
-      ],
-      "protocols": [
-        "DNS",
-        "DoH"
-      ],
-      "status": "active",
-      "doh_url": "https://v.recipes/dns-query",
-      "description": "DoH server provided by ❌",
-      "hostname": "v.recipes",
-      "port": 443,
-      "path": "/dns-query"
-    },
-    {
       "id": "c534b189f01424a34c11afdb052931e0",
       "address": "dns.vaioswolke.xyz",
       "type": "DoH",
@@ -18895,6 +18918,29 @@
       "dot": "vaioswolke.xyz",
       "description": "DoT server provided by ❌",
       "hostname": "vaioswolke.xyz"
+    },
+    {
+      "id": "54bf81ef47264be729d4d30e9f176cc3",
+      "address": "dns.w3ctag.org",
+      "type": "DoH",
+      "provider": "w3c tag",
+      "name": "w3c tag",
+      "sources": [
+        "curl"
+      ],
+      "categories": [
+        "Standard"
+      ],
+      "protocols": [
+        "DNS",
+        "DoH"
+      ],
+      "status": "active",
+      "doh_url": "https://dns.w3ctag.org/dns-query",
+      "description": "DoH server provided by w3c tag",
+      "hostname": "dns.w3ctag.org",
+      "port": 443,
+      "path": "/dns-query"
     },
     {
       "id": "f6795ef676f24c36a735417f50ab522e",
@@ -18941,29 +18987,6 @@
       "hostname": "waringer-atg.de"
     },
     {
-      "id": "54bf81ef47264be729d4d30e9f176cc3",
-      "address": "dns.w3ctag.org",
-      "type": "DoH",
-      "provider": "w3c tag",
-      "name": "w3c tag",
-      "sources": [
-        "curl"
-      ],
-      "categories": [
-        "Standard"
-      ],
-      "protocols": [
-        "DNS",
-        "DoH"
-      ],
-      "status": "active",
-      "doh_url": "https://dns.w3ctag.org/dns-query",
-      "description": "DoH server provided by W3C TAG",
-      "hostname": "dns.w3ctag.org",
-      "port": 443,
-      "path": "/dns-query"
-    },
-    {
       "id": "251ede727455eaafc4cac29b16604231",
       "address": "zdn.ro",
       "type": "DoH",
@@ -19006,29 +19029,6 @@
       "dot": "zdn.ro",
       "description": "DoT server provided by ❌",
       "hostname": "zdn.ro"
-    },
-    {
-      "id": "11604cc65343de6ab6929d84470967cc",
-      "address": "ns2.4netguides.org",
-      "type": "DoH",
-      "provider": "4netguides",
-      "name": "4netguides",
-      "sources": [
-        "curl"
-      ],
-      "categories": [
-        "Standard"
-      ],
-      "protocols": [
-        "DNS",
-        "DoH"
-      ],
-      "status": "active",
-      "doh_url": "https://ns2.4netguides.org/dns-query",
-      "description": "DoH server provided by 4NetGuides",
-      "hostname": "ns2.4netguides.org",
-      "port": 443,
-      "path": "/dns-query"
     },
     {
       "id": "13104b47668fc9076711b9de95c2eaf4",
@@ -19947,7 +19947,7 @@
       "path": "/en/canadian-shield/configure/summary-cira-canadian-shield-dns-resolver-addresses/"
     },
     {
-      "id": "14635015ffac6d5433addccbe6366be1",
+      "id": "723fead7daca3ab71715cc14f85a2116",
       "address": "support.opendns.com",
       "type": "DoH",
       "provider": "sign in",
@@ -19963,11 +19963,11 @@
         "DoH"
       ],
       "status": "active",
-      "doh_url": "https://support.opendns.com/hc/en-us/articles/360038086532-Using-DNS-over-HTTPS-DoH-with-OpenDNS",
+      "doh_url": "https://support.opendns.com/hc/en-us/articles/360038086532-using-dns-over-https-doh-with-opendns",
       "description": "DoH server provided by Sign in",
       "hostname": "support.opendns.com",
       "port": 443,
-      "path": "/hc/en-us/articles/360038086532-Using-DNS-over-HTTPS-DoH-with-OpenDNS"
+      "path": "/hc/en-us/articles/360038086532-using-dns-over-https-doh-with-opendns"
     },
     {
       "id": "2f85c79913ba773748ce5042230896d9",
@@ -20131,29 +20131,6 @@
       "path": "/doh/"
     },
     {
-      "id": "594ef9c728cacb914d06a8b585dc5e83",
-      "address": "www.dnshome.de",
-      "type": "DoH",
-      "provider": "sign in",
-      "name": "sign in",
-      "sources": [
-        "curl"
-      ],
-      "categories": [
-        "Standard"
-      ],
-      "protocols": [
-        "DNS",
-        "DoH"
-      ],
-      "status": "active",
-      "doh_url": "https://www.dnshome.de/doh-dot-public-resolver.php",
-      "description": "DoH server provided by Sign in",
-      "hostname": "www.dnshome.de",
-      "port": 443,
-      "path": "/doh-dot-public-resolver.php"
-    },
-    {
       "id": "a37b6b28ca5a044c4039bf0d775353ca",
       "address": "dnsdoh.art",
       "type": "DoH",
@@ -20175,6 +20152,29 @@
       "hostname": "dnsdoh.art",
       "port": 443,
       "path": "/"
+    },
+    {
+      "id": "594ef9c728cacb914d06a8b585dc5e83",
+      "address": "www.dnshome.de",
+      "type": "DoH",
+      "provider": "sign in",
+      "name": "sign in",
+      "sources": [
+        "curl"
+      ],
+      "categories": [
+        "Standard"
+      ],
+      "protocols": [
+        "DNS",
+        "DoH"
+      ],
+      "status": "active",
+      "doh_url": "https://www.dnshome.de/doh-dot-public-resolver.php",
+      "description": "DoH server provided by Sign in",
+      "hostname": "www.dnshome.de",
+      "port": 443,
+      "path": "/doh-dot-public-resolver.php"
     },
     {
       "id": "a1bad79656037910865d13d7960c68a9",
@@ -20706,7 +20706,7 @@
       "path": "/dns/free-public-dns/"
     },
     {
-      "id": "28dc6ceb47d808fc1bff6b12dedf99de",
+      "id": "55d12912a831ba51202caea45b9e216a",
       "address": "wiki.sunet.se",
       "type": "DoH",
       "provider": "sign in",
@@ -20722,11 +20722,11 @@
         "DoH"
       ],
       "status": "active",
-      "doh_url": "https://wiki.sunet.se/display/DNS/Sunet+DNS",
+      "doh_url": "https://wiki.sunet.se/display/dns/sunet+dns",
       "description": "DoH server provided by Sign in",
       "hostname": "wiki.sunet.se",
       "port": 443,
-      "path": "/display/DNS/Sunet+DNS"
+      "path": "/display/dns/sunet+dns"
     },
     {
       "id": "11f0d72f0377e0f93b5eecce16d33578",
@@ -20752,7 +20752,7 @@
       "path": "/en/switch-public-dns"
     },
     {
-      "id": "882d720924c3a27c2ba3f735ab9ba95e",
+      "id": "6cfaa94510d77ccf0913a281e3e33726",
       "address": "telekomhilft.telekom.de",
       "type": "DoH",
       "provider": "sign in",
@@ -20768,11 +20768,34 @@
         "DoH"
       ],
       "status": "active",
-      "doh_url": "https://telekomhilft.telekom.de/t5/Offentliche-Tests-Umfragen/Telekom-hilft-Labor-Testet-mit-uns-DNS-over-HTTPS/m-p/5008054",
+      "doh_url": "https://telekomhilft.telekom.de/t5/offentliche-tests-umfragen/telekom-hilft-labor-testet-mit-uns-dns-over-https/m-p/5008054",
       "description": "DoH server provided by Sign in",
       "hostname": "telekomhilft.telekom.de",
       "port": 443,
-      "path": "/t5/Offentliche-Tests-Umfragen/Telekom-hilft-Labor-Testet-mit-uns-DNS-over-HTTPS/m-p/5008054"
+      "path": "/t5/offentliche-tests-umfragen/telekom-hilft-labor-testet-mit-uns-dns-over-https/m-p/5008054"
+    },
+    {
+      "id": "2433e54e99391275c715912dd0914f7f",
+      "address": "github.com",
+      "type": "DoH",
+      "provider": "sign in",
+      "name": "sign in",
+      "sources": [
+        "curl"
+      ],
+      "categories": [
+        "Standard"
+      ],
+      "protocols": [
+        "DNS",
+        "DoH"
+      ],
+      "status": "active",
+      "doh_url": "https://github.com/thegreatazizi/secure-dns-over-https-cloudflare-worker",
+      "description": "DoH server provided by Sign in",
+      "hostname": "github.com",
+      "port": 443,
+      "path": "/thegreatazizi/secure-dns-over-https-cloudflare-worker"
     },
     {
       "id": "6ea5564d57fa2dcdcb098f600f1cbe0a",
@@ -20819,29 +20842,6 @@
       "hostname": "tools.ietf.org",
       "port": 443,
       "path": "/html/draft-vixie-dnsext-dns0x20-00"
-    },
-    {
-      "id": "99b8d768d47066f09d66b2ece4fb4fc8",
-      "address": "github.com",
-      "type": "DoH",
-      "provider": "sign in",
-      "name": "sign in",
-      "sources": [
-        "curl"
-      ],
-      "categories": [
-        "Standard"
-      ],
-      "protocols": [
-        "DNS",
-        "DoH"
-      ],
-      "status": "active",
-      "doh_url": "https://github.com/TheGreatAzizi/Secure-DNS-over-HTTPS-Cloudflare-Worker",
-      "description": "DoH server provided by Sign in",
-      "hostname": "github.com",
-      "port": 443,
-      "path": "/TheGreatAzizi/Secure-DNS-over-HTTPS-Cloudflare-Worker"
     },
     {
       "id": "5c95b61b64a6f57deb57311d7c768074",
@@ -20936,7 +20936,7 @@
       "path": "/docs/dns/"
     },
     {
-      "id": "beff200a7aaf84c2109354e8fb5dc758",
+      "id": "7f29eda2ea86ff06e12795490a3ed272",
       "address": "wikitech.wikimedia.org",
       "type": "DoH",
       "provider": "sign in",
@@ -20952,11 +20952,11 @@
         "DoH"
       ],
       "status": "active",
-      "doh_url": "https://wikitech.wikimedia.org/wiki/Wikimedia_DNS",
+      "doh_url": "https://wikitech.wikimedia.org/wiki/wikimedia_dns",
       "description": "DoH server provided by Sign in",
       "hostname": "wikitech.wikimedia.org",
       "port": 443,
-      "path": "/wiki/Wikimedia_DNS"
+      "path": "/wiki/wikimedia_dns"
     },
     {
       "id": "a399f4ad50be29e60f889c16387f962c",
