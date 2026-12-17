@@ -1,16 +1,16 @@
 {
   "version": 1,
-  "updated_at": "2026-12-13T10:32:29.918162+00:00",
-  "total": 2811,
+  "updated_at": "2026-12-17T03:43:33.706428+00:00",
+  "total": 2797,
   "categories": {
-    "AdBlock": 157,
-    "Adult Filter": 39,
-    "Family": 39,
-    "Malware": 40,
+    "AdBlock": 152,
+    "Adult Filter": 37,
+    "Family": 38,
+    "Malware": 36,
     "Private": 15,
     "Security": 60,
-    "Standard": 2508,
-    "Unfiltered": 72
+    "Standard": 2503,
+    "Unfiltered": 68
   },
   "dns": [
     {
@@ -3995,50 +3995,6 @@
       "port": 443
     },
     {
-      "id": "48bd9107337b355c7235734144011a7a",
-      "address": "160.191.182.216",
-      "type": "IPv4",
-      "provider": "dnscry.pt-bengaluru-ipv4",
-      "name": "dnscry.pt-bengaluru-ipv4",
-      "sources": [
-        "dnscrypt"
-      ],
-      "categories": [
-        "Standard"
-      ],
-      "protocols": [
-        "DNS",
-        "DNSCrypt"
-      ],
-      "status": "active",
-      "dnscrypt": true,
-      "description": "dnscry.pt Bengaluru resolver. IPv4 endpoint. Operated by dnscry.pt. No query logs, no intentional filtering, blocking, redirecting or rewriting, DNSSEC validation. All dnscry.pt resolvers can also be used as Anonymized DNSCrypt relays. https://www.dnscry.pt",
-      "hostname": "2.dnscrypt-cert.dnscry.pt",
-      "port": 443
-    },
-    {
-      "id": "d4200d3a8e6d268995f5f8cf31b745bf",
-      "address": "2401:d4e0:1:f7fd::53",
-      "type": "IPv6",
-      "provider": "dnscry.pt-bengaluru-ipv6",
-      "name": "dnscry.pt-bengaluru-ipv6",
-      "sources": [
-        "dnscrypt"
-      ],
-      "categories": [
-        "Standard"
-      ],
-      "protocols": [
-        "DNS",
-        "DNSCrypt"
-      ],
-      "status": "active",
-      "dnscrypt": true,
-      "description": "dnscry.pt Bengaluru resolver. IPv6 endpoint. Operated by dnscry.pt. No query logs, no intentional filtering, blocking, redirecting or rewriting, DNSSEC validation. All dnscry.pt resolvers can also be used as Anonymized DNSCrypt relays. https://www.dnscry.pt",
-      "hostname": "2.dnscrypt-cert.dnscry.pt",
-      "port": 443
-    },
-    {
       "id": "d05d3fb4dc3b54f9d58baeac21779e14",
       "address": "95.131.202.105",
       "type": "IPv4",
@@ -4841,29 +4797,6 @@
       "path": "/dns-query"
     },
     {
-      "id": "3a47670534baf3dda95b9ca2cc746dd3",
-      "address": "160.191.182.216",
-      "type": "IPv4",
-      "provider": "dnscry.pt-doh-bengaluru-ipv4",
-      "name": "dnscry.pt-doh-bengaluru-ipv4",
-      "sources": [
-        "dnscrypt"
-      ],
-      "categories": [
-        "Standard"
-      ],
-      "protocols": [
-        "DNS",
-        "DoH"
-      ],
-      "status": "active",
-      "doh_url": "https://blr01.dnscry.pt/dns-query",
-      "description": "dnscry.pt Bengaluru DoH resolver. IPv4 endpoint. Operated by dnscry.pt. No query logs, no intentional filtering, blocking, redirecting or rewriting, DNSSEC validation. https://www.dnscry.pt",
-      "hostname": "blr01.dnscry.pt",
-      "port": 443,
-      "path": "/dns-query"
-    },
-    {
       "id": "2e17e792763fbb9cd97e34d21c9fa22f",
       "address": "95.131.202.105",
       "type": "IPv4",
@@ -5417,29 +5350,6 @@
       "path": "/dns-query"
     },
     {
-      "id": "1378045b3f485e0132fa3b4914acb250",
-      "address": "192.71.218.121",
-      "type": "IPv4",
-      "provider": "dnscry.pt-doh-hafnarfjordur-ipv4",
-      "name": "dnscry.pt-doh-hafnarfjordur-ipv4",
-      "sources": [
-        "dnscrypt"
-      ],
-      "categories": [
-        "Standard"
-      ],
-      "protocols": [
-        "DNS",
-        "DoH"
-      ],
-      "status": "active",
-      "doh_url": "https://haf01.dnscry.pt/dns-query",
-      "description": "dnscry.pt Hafnarfjordur DoH resolver. IPv4 endpoint. Operated by dnscry.pt. No query logs, no intentional filtering, blocking, redirecting or rewriting, DNSSEC validation. https://www.dnscry.pt",
-      "hostname": "haf01.dnscry.pt",
-      "port": 443,
-      "path": "/dns-query"
-    },
-    {
       "id": "356138d54baa5c013e7f50b2dc47616b",
       "address": "23.191.80.43",
       "type": "IPv4",
@@ -5758,29 +5668,6 @@
       "doh_url": "https://jax01.dnscry.pt/dns-query",
       "description": "dnscry.pt Jacksonville DoH resolver. IPv4 endpoint. Operated by dnscry.pt. No query logs, no intentional filtering, blocking, redirecting or rewriting, DNSSEC validation. https://www.dnscry.pt",
       "hostname": "jax01.dnscry.pt",
-      "port": 443,
-      "path": "/dns-query"
-    },
-    {
-      "id": "130037445dacf1b93e76b3f15f1bbb0d",
-      "address": "151.243.222.94",
-      "type": "IPv4",
-      "provider": "dnscry.pt-doh-jakarta-ipv4",
-      "name": "dnscry.pt-doh-jakarta-ipv4",
-      "sources": [
-        "dnscrypt"
-      ],
-      "categories": [
-        "Standard"
-      ],
-      "protocols": [
-        "DNS",
-        "DoH"
-      ],
-      "status": "active",
-      "doh_url": "https://jkt01.dnscry.pt/dns-query",
-      "description": "dnscry.pt Jakarta DoH resolver. IPv4 endpoint. Operated by dnscry.pt. No query logs, no intentional filtering, blocking, redirecting or rewriting, DNSSEC validation. https://www.dnscry.pt",
-      "hostname": "jkt01.dnscry.pt",
       "port": 443,
       "path": "/dns-query"
     },
@@ -6798,6 +6685,29 @@
       "path": "/dns-query"
     },
     {
+      "id": "46ea8e05e73612094dbb1ccb31e996d0",
+      "address": "103.131.189.191",
+      "type": "IPv4",
+      "provider": "dnscry.pt-doh-taipeh-ipv4",
+      "name": "dnscry.pt-doh-taipeh-ipv4",
+      "sources": [
+        "dnscrypt"
+      ],
+      "categories": [
+        "Standard"
+      ],
+      "protocols": [
+        "DNS",
+        "DoH"
+      ],
+      "status": "active",
+      "doh_url": "https://tpe01.dnscry.pt/dns-query",
+      "description": "dnscry.pt Taipeh DoH resolver. IPv4 endpoint. Operated by dnscry.pt. No query logs, no intentional filtering, blocking, redirecting or rewriting, DNSSEC validation. https://www.dnscry.pt",
+      "hostname": "tpe01.dnscry.pt",
+      "port": 443,
+      "path": "/dns-query"
+    },
+    {
       "id": "43a52044fd364704a4b4b844ecb593b6",
       "address": "185.194.53.22",
       "type": "IPv4",
@@ -7583,50 +7493,6 @@
       "port": 443
     },
     {
-      "id": "8a4800c37d726e4b80e0c86f91c73bc0",
-      "address": "192.71.218.121",
-      "type": "IPv4",
-      "provider": "dnscry.pt-hafnarfjordur-ipv4",
-      "name": "dnscry.pt-hafnarfjordur-ipv4",
-      "sources": [
-        "dnscrypt"
-      ],
-      "categories": [
-        "Standard"
-      ],
-      "protocols": [
-        "DNS",
-        "DNSCrypt"
-      ],
-      "status": "active",
-      "dnscrypt": true,
-      "description": "dnscry.pt Hafnarfjordur resolver. IPv4 endpoint. Operated by dnscry.pt. No query logs, no intentional filtering, blocking, redirecting or rewriting, DNSSEC validation. All dnscry.pt resolvers can also be used as Anonymized DNSCrypt relays. https://www.dnscry.pt",
-      "hostname": "2.dnscrypt-cert.dnscry.pt",
-      "port": 443
-    },
-    {
-      "id": "664a79e5000d85267a6b3cce54b9c129",
-      "address": "2a03:f80:354:36a1::1",
-      "type": "IPv6",
-      "provider": "dnscry.pt-hafnarfjordur-ipv6",
-      "name": "dnscry.pt-hafnarfjordur-ipv6",
-      "sources": [
-        "dnscrypt"
-      ],
-      "categories": [
-        "Standard"
-      ],
-      "protocols": [
-        "DNS",
-        "DNSCrypt"
-      ],
-      "status": "active",
-      "dnscrypt": true,
-      "description": "dnscry.pt Hafnarfjordur resolver. IPv6 endpoint. Operated by dnscry.pt. No query logs, no intentional filtering, blocking, redirecting or rewriting, DNSSEC validation. All dnscry.pt resolvers can also be used as Anonymized DNSCrypt relays. https://www.dnscry.pt",
-      "hostname": "2.dnscrypt-cert.dnscry.pt",
-      "port": 443
-    },
-    {
       "id": "4460881adbf470a2140b74507692cd28",
       "address": "23.191.80.43",
       "type": "IPv4",
@@ -8173,50 +8039,6 @@
       "status": "active",
       "dnscrypt": true,
       "description": "dnscry.pt Jacksonville resolver. IPv6 endpoint. Operated by dnscry.pt. No query logs, no intentional filtering, blocking, redirecting or rewriting, DNSSEC validation. All dnscry.pt resolvers can also be used as Anonymized DNSCrypt relays. https://www.dnscry.pt",
-      "hostname": "2.dnscrypt-cert.dnscry.pt",
-      "port": 443
-    },
-    {
-      "id": "f83464da8ced66b9d7f7302483ee4859",
-      "address": "151.243.222.94",
-      "type": "IPv4",
-      "provider": "dnscry.pt-jakarta-ipv4",
-      "name": "dnscry.pt-jakarta-ipv4",
-      "sources": [
-        "dnscrypt"
-      ],
-      "categories": [
-        "Standard"
-      ],
-      "protocols": [
-        "DNS",
-        "DNSCrypt"
-      ],
-      "status": "active",
-      "dnscrypt": true,
-      "description": "dnscry.pt Jakarta resolver. IPv4 endpoint. Operated by dnscry.pt. No query logs, no intentional filtering, blocking, redirecting or rewriting, DNSSEC validation. All dnscry.pt resolvers can also be used as Anonymized DNSCrypt relays. https://www.dnscry.pt",
-      "hostname": "2.dnscrypt-cert.dnscry.pt",
-      "port": 443
-    },
-    {
-      "id": "9ed7f95c949f5c420628262979bd1ceb",
-      "address": "2407:6ac0:3:5:1234:4321:89:1",
-      "type": "IPv6",
-      "provider": "dnscry.pt-jakarta-ipv6",
-      "name": "dnscry.pt-jakarta-ipv6",
-      "sources": [
-        "dnscrypt"
-      ],
-      "categories": [
-        "Standard"
-      ],
-      "protocols": [
-        "DNS",
-        "DNSCrypt"
-      ],
-      "status": "active",
-      "dnscrypt": true,
-      "description": "dnscry.pt Jakarta resolver. IPv6 endpoint. Operated by dnscry.pt. No query logs, no intentional filtering, blocking, redirecting or rewriting, DNSSEC validation. All dnscry.pt resolvers can also be used as Anonymized DNSCrypt relays. https://www.dnscry.pt",
       "hostname": "2.dnscrypt-cert.dnscry.pt",
       "port": 443
     },
@@ -10135,6 +9957,50 @@
       "port": 443
     },
     {
+      "id": "c0129599b85944fef3adaf8dbd862a78",
+      "address": "103.131.189.191",
+      "type": "IPv4",
+      "provider": "dnscry.pt-taipeh-ipv4",
+      "name": "dnscry.pt-taipeh-ipv4",
+      "sources": [
+        "dnscrypt"
+      ],
+      "categories": [
+        "Standard"
+      ],
+      "protocols": [
+        "DNS",
+        "DNSCrypt"
+      ],
+      "status": "active",
+      "dnscrypt": true,
+      "description": "dnscry.pt Taipeh resolver. IPv4 endpoint. Operated by dnscry.pt. No query logs, no intentional filtering, blocking, redirecting or rewriting, DNSSEC validation. All dnscry.pt resolvers can also be used as Anonymized DNSCrypt relays. https://www.dnscry.pt",
+      "hostname": "2.dnscrypt-cert.dnscry.pt",
+      "port": 443
+    },
+    {
+      "id": "71bd9ee96daa4f21db9ec73148fd65f8",
+      "address": "2403:cfc0:1004::b5b:47ff",
+      "type": "IPv6",
+      "provider": "dnscry.pt-taipeh-ipv6",
+      "name": "dnscry.pt-taipeh-ipv6",
+      "sources": [
+        "dnscrypt"
+      ],
+      "categories": [
+        "Standard"
+      ],
+      "protocols": [
+        "DNS",
+        "DNSCrypt"
+      ],
+      "status": "active",
+      "dnscrypt": true,
+      "description": "dnscry.pt Taipeh resolver. IPv6 endpoint. Operated by dnscry.pt. No query logs, no intentional filtering, blocking, redirecting or rewriting, DNSSEC validation. All dnscry.pt resolvers can also be used as Anonymized DNSCrypt relays. https://www.dnscry.pt",
+      "hostname": "2.dnscrypt-cert.dnscry.pt",
+      "port": 443
+    },
+    {
       "id": "92c5fc747afc841291a48ee257b73a18",
       "address": "185.194.53.22",
       "type": "IPv4",
@@ -11925,152 +11791,6 @@
       "path": "/dns-query"
     },
     {
-      "id": "7813eee2d3e78d4034b6f68503ba90ea",
-      "address": "194.242.2.3",
-      "type": "IPv4",
-      "provider": "mullvad-adblock-doh",
-      "name": "mullvad-adblock-doh",
-      "sources": [
-        "dnscrypt"
-      ],
-      "categories": [
-        "AdBlock"
-      ],
-      "protocols": [
-        "DNS",
-        "DoH"
-      ],
-      "status": "active",
-      "doh_url": "https://adblock.dns.mullvad.net/dns-query",
-      "description": "Mullvad Ads & Trackers resolver. - Deprecated, will be shot down on 11/02/2026 Available through servers in multiple locations around the world. No logging, DNSSEC-capable. Blocks ads and trackers. Operated by Mullvad. Service page: https://mullvad.net/en/help/dns-over-https-and-dns-over-tls/",
-      "hostname": "adblock.dns.mullvad.net",
-      "port": 443,
-      "path": "/dns-query"
-    },
-    {
-      "id": "b748ce0232ce6fbaea641810471e644e",
-      "address": "194.242.2.9",
-      "type": "IPv4",
-      "provider": "mullvad-all-doh",
-      "name": "mullvad-all-doh",
-      "sources": [
-        "dnscrypt"
-      ],
-      "categories": [
-        "AdBlock",
-        "Adult Filter",
-        "Malware"
-      ],
-      "protocols": [
-        "DNS",
-        "DoH"
-      ],
-      "status": "active",
-      "doh_url": "https://all.dns.mullvad.net/dns-query",
-      "description": "Mullvad all-filter resolver. - Deprecated, will be shot down on 11/02/2026 Available through servers in multiple locations around the world. No logging, DNSSEC-capable. Blocks ads, trackers, malware, adult content, gambling and social media. Operated by Mullvad. Service page: https://mullvad.net/en/help/dns-over-https-and-dns-over-tls/",
-      "hostname": "all.dns.mullvad.net",
-      "port": 443,
-      "path": "/dns-query"
-    },
-    {
-      "id": "ac517e115737d7277108da3f79df4fea",
-      "address": "194.242.2.4",
-      "type": "IPv4",
-      "provider": "mullvad-base-doh",
-      "name": "mullvad-base-doh",
-      "sources": [
-        "dnscrypt"
-      ],
-      "categories": [
-        "AdBlock",
-        "Malware"
-      ],
-      "protocols": [
-        "DNS",
-        "DoH"
-      ],
-      "status": "active",
-      "doh_url": "https://base.dns.mullvad.net/dns-query",
-      "description": "Mullvad base filtering resolver. - Deprecated, will be shot down on 11/02/2026 Available through servers in multiple locations around the world. No logging, DNSSEC-capable. Blocks ads, trackers and malware. Operated by Mullvad. Service page: https://mullvad.net/en/help/dns-over-https-and-dns-over-tls/",
-      "hostname": "base.dns.mullvad.net",
-      "port": 443,
-      "path": "/dns-query"
-    },
-    {
-      "id": "adf08aaf5c7d84d41a46e6deea312fb5",
-      "address": "194.242.2.2",
-      "type": "IPv4",
-      "provider": "mullvad-doh",
-      "name": "mullvad-doh",
-      "sources": [
-        "dnscrypt",
-        "curl"
-      ],
-      "categories": [
-        "Unfiltered"
-      ],
-      "protocols": [
-        "DNS",
-        "DoH"
-      ],
-      "status": "active",
-      "doh_url": "https://dns.mullvad.net/dns-query",
-      "description": "Mullvad non-filtering public resolver. - Deprecated, will be shot down on 11/02/2026 Available through servers in multiple locations around the world. No logging, DNSSEC-capable. Operated by Mullvad. Service page: https://mullvad.net/en/help/dns-over-https-and-dns-over-tls/",
-      "hostname": "dns.mullvad.net",
-      "port": 443,
-      "path": "/dns-query"
-    },
-    {
-      "id": "bcfb1fd1e2f57f1fe3acf1c1857c8c43",
-      "address": "194.242.2.5",
-      "type": "IPv4",
-      "provider": "mullvad-extend-doh",
-      "name": "mullvad-extend-doh",
-      "sources": [
-        "dnscrypt"
-      ],
-      "categories": [
-        "AdBlock",
-        "Malware"
-      ],
-      "protocols": [
-        "DNS",
-        "DoH"
-      ],
-      "status": "active",
-      "doh_url": "https://extended.dns.mullvad.net/dns-query",
-      "description": "Mullvad extended filtering resolver. - Deprecated, will be shot down on 11/02/2026 Available through servers in multiple locations around the world. No logging, DNSSEC-capable. Blocks ads, trackers, malware and social media. Operated by Mullvad. Service page: https://mullvad.net/en/help/dns-over-https-and-dns-over-tls/",
-      "hostname": "extended.dns.mullvad.net",
-      "port": 443,
-      "path": "/dns-query"
-    },
-    {
-      "id": "8045d4076c84ea58240c3be21a83e3e5",
-      "address": "194.242.2.6",
-      "type": "IPv4",
-      "provider": "mullvad-family-doh",
-      "name": "mullvad-family-doh",
-      "sources": [
-        "dnscrypt"
-      ],
-      "categories": [
-        "AdBlock",
-        "Family",
-        "Adult Filter",
-        "Malware"
-      ],
-      "protocols": [
-        "DNS",
-        "DoH"
-      ],
-      "status": "active",
-      "doh_url": "https://family.dns.mullvad.net/dns-query",
-      "description": "Mullvad family filtering resolver. - Deprecated, will be shot down on 11/02/2026 Available through servers in multiple locations around the world. No logging, DNSSEC-capable. Blocks ads, trackers, malware, adult content and gambling. Operated by Mullvad. Service page: https://mullvad.net/en/help/dns-over-https-and-dns-over-tls/",
-      "hostname": "family.dns.mullvad.net",
-      "port": 443,
-      "path": "/dns-query"
-    },
-    {
       "id": "466debb94e6e85592876f0f4f0ca640d",
       "address": "45.90.30.0",
       "type": "IPv4",
@@ -12325,28 +12045,6 @@
       "hostname": "helios.plan9-dns.com",
       "port": 443,
       "path": "/dns-query"
-    },
-    {
-      "id": "db121a2bfefb7a54eebf7a387ec25970",
-      "address": "2001:19f0:b400:1d8c:5400:4ff:fe11:b15a",
-      "type": "IPv6",
-      "provider": "plan9dns-mx-ipv6",
-      "name": "plan9dns-mx-ipv6",
-      "sources": [
-        "dnscrypt"
-      ],
-      "categories": [
-        "Unfiltered"
-      ],
-      "protocols": [
-        "DNS",
-        "DNSCrypt"
-      ],
-      "status": "active",
-      "dnscrypt": true,
-      "description": "plan9-dns Mexico City resolver. IPv6 endpoint. helios.plan9-dns.com, operated by jlongua and hosted on Vultr in Mexico City, Mexico. No logs, no filtering, DNSSEC. Project page: https://jlongua.github.io/plan9-dns/",
-      "hostname": "2.dnscrypt-cert.helios.plan9-dns.com",
-      "port": 8443
     },
     {
       "id": "0f27de09c239c26a0324dc932c5c97ef",
@@ -13181,50 +12879,6 @@
       "description": "Scaleway Paris resolver. IPv6-only DEV1-S instance donated by Scaleway.com. DNSSEC, non-logged, uncensored. Maintained by Frank Denis (@jedisct1) and hosted by Scaleway. Provider: https://www.scaleway.com/",
       "hostname": "2.dnscrypt-cert.fr.dnscrypt.org",
       "port": 443
-    },
-    {
-      "id": "5396a9630444a07c42352e801a45e487",
-      "address": "185.195.236.16",
-      "type": "IPv4",
-      "provider": "searx-se-ipv4",
-      "name": "searx-se-ipv4",
-      "sources": [
-        "dnscrypt"
-      ],
-      "categories": [
-        "Unfiltered"
-      ],
-      "protocols": [
-        "DNS",
-        "DNSCrypt"
-      ],
-      "status": "active",
-      "dnscrypt": true,
-      "description": "searx.se Swedish resolver. IPv4 endpoint. No filtering, no logging. Operated by the searx.se project.",
-      "hostname": "2.dnscrypt-cert.searx-cc",
-      "port": 5443
-    },
-    {
-      "id": "437e23831d9ee64502bf99cde91705b3",
-      "address": "2a09:b280:fe01:e::a",
-      "type": "IPv6",
-      "provider": "searx-se-ipv6",
-      "name": "searx-se-ipv6",
-      "sources": [
-        "dnscrypt"
-      ],
-      "categories": [
-        "Unfiltered"
-      ],
-      "protocols": [
-        "DNS",
-        "DNSCrypt"
-      ],
-      "status": "active",
-      "dnscrypt": true,
-      "description": "searx.se Swedish resolver. IPv6 endpoint. No filtering, no logging. Operated by the searx.se project.",
-      "hostname": "2.dnscrypt-cert.searx-cc",
-      "port": 5443
     },
     {
       "id": "726748c3d669e30ee87d784668984d7e",
@@ -41405,6 +41059,29 @@
       "dot": "muellerstech.de",
       "description": "DoT server provided by ❌",
       "hostname": "muellerstech.de"
+    },
+    {
+      "id": "ea6cc27a5a5f1196dfb49969bea99561",
+      "address": "dns.mullvad.net",
+      "type": "DoH",
+      "provider": "❌",
+      "name": "❌",
+      "sources": [
+        "curl"
+      ],
+      "categories": [
+        "Standard"
+      ],
+      "protocols": [
+        "DNS",
+        "DoH"
+      ],
+      "status": "active",
+      "doh_url": "https://dns.mullvad.net/dns-query",
+      "description": "DoH server provided by ❌",
+      "hostname": "dns.mullvad.net",
+      "port": 443,
+      "path": "/dns-query"
     },
     {
       "id": "6798c689535dd887d0cef9ded6a1aff1",
