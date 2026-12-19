@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-17T03:43:33.706428+00:00",
-  "total": 2797,
+  "updated_at": "2026-12-19T02:53:35.136177+00:00",
+  "total": 2795,
   "categories": {
     "AdBlock": 152,
     "Adult Filter": 37,
@@ -9,7 +9,7 @@
     "Malware": 36,
     "Private": 15,
     "Security": 60,
-    "Standard": 2503,
+    "Standard": 2501,
     "Unfiltered": 68
   },
   "dns": [
@@ -29474,27 +29474,6 @@
       "path": "/dns-query"
     },
     {
-      "id": "d65ce5ac4f54d54bf3046fbd51f5fb86",
-      "address": "ffmuc.net",
-      "type": "DoT",
-      "provider": "✔️",
-      "name": "✔️",
-      "sources": [
-        "curl"
-      ],
-      "categories": [
-        "Standard"
-      ],
-      "protocols": [
-        "DNS",
-        "DoT"
-      ],
-      "status": "active",
-      "dot": "ffmuc.net",
-      "description": "DoT server provided by ✔️",
-      "hostname": "ffmuc.net"
-    },
-    {
       "id": "66e2ede4fbba82f99c82a2b2b5020b48",
       "address": "dns.fizz.studio",
       "type": "DoH",
@@ -36383,11 +36362,11 @@
       "hostname": "kebree.fr"
     },
     {
-      "id": "b867eaabed63736ffd4f30b4348e0787",
+      "id": "8466af9a0fe035d5ff5bff50dd66157d",
       "address": "doh.kekew.info",
       "type": "DoH",
-      "provider": "❌",
-      "name": "❌",
+      "provider": "keke opennic",
+      "name": "keke opennic",
       "sources": [
         "curl"
       ],
@@ -36400,31 +36379,10 @@
       ],
       "status": "active",
       "doh_url": "https://doh.kekew.info/dns-query",
-      "description": "DoH server provided by ❌",
+      "description": "DoH server provided by Keke OpenNIC",
       "hostname": "doh.kekew.info",
       "port": 443,
       "path": "/dns-query"
-    },
-    {
-      "id": "dbbfec2c839c8cb4a6c53e1ffa1574bc",
-      "address": "kekew.info",
-      "type": "DoT",
-      "provider": "❌",
-      "name": "❌",
-      "sources": [
-        "curl"
-      ],
-      "categories": [
-        "Standard"
-      ],
-      "protocols": [
-        "DNS",
-        "DoT"
-      ],
-      "status": "active",
-      "dot": "kekew.info",
-      "description": "DoT server provided by ❌",
-      "hostname": "kekew.info"
     },
     {
       "id": "b5277744c4f5863e413c738d3d29f938",
