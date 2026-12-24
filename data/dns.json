@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-19T02:53:35.136177+00:00",
-  "total": 2795,
+  "updated_at": "2026-12-24T03:54:02.298864+00:00",
+  "total": 2793,
   "categories": {
     "AdBlock": 152,
     "Adult Filter": 37,
@@ -9,7 +9,7 @@
     "Malware": 36,
     "Private": 15,
     "Security": 60,
-    "Standard": 2501,
+    "Standard": 2499,
     "Unfiltered": 68
   },
   "dns": [
@@ -46223,29 +46223,6 @@
       "hostname": "ppppparas.top"
     },
     {
-      "id": "68f162c5b93f0b8feb60f43f3f3a9de7",
-      "address": "dns.practicallyunhackable.com",
-      "type": "DoH",
-      "provider": "practically unhackable",
-      "name": "practically unhackable",
-      "sources": [
-        "curl"
-      ],
-      "categories": [
-        "Standard"
-      ],
-      "protocols": [
-        "DNS",
-        "DoH"
-      ],
-      "status": "active",
-      "doh_url": "https://dns.practicallyunhackable.com/dns-query",
-      "description": "DoH server provided by practically unhackable",
-      "hostname": "dns.practicallyunhackable.com",
-      "port": 443,
-      "path": "/dns-query"
-    },
-    {
       "id": "631c3e3f0df1023adfa43f6404e50611",
       "address": "dns.prajwolbikramadhikari.com.np",
       "type": "DoH",
@@ -61691,29 +61668,6 @@
       "hostname": "github.com",
       "port": 443,
       "path": "/jlongua/plan9-dns"
-    },
-    {
-      "id": "70d59f66685f9529b51ce8101f4257f5",
-      "address": "practicallyunhackable.com",
-      "type": "DoH",
-      "provider": "sign in",
-      "name": "sign in",
-      "sources": [
-        "curl"
-      ],
-      "categories": [
-        "Standard"
-      ],
-      "protocols": [
-        "DNS",
-        "DoH"
-      ],
-      "status": "active",
-      "doh_url": "https://practicallyunhackable.com/dns",
-      "description": "DoH server provided by Sign in",
-      "hostname": "practicallyunhackable.com",
-      "port": 443,
-      "path": "/dns"
     },
     {
       "id": "e3596415697a322381abd3823b79abdf",

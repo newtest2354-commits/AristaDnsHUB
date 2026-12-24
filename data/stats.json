@@ -1,11 +1,11 @@
 {
-  "total_dns": 2795,
+  "total_dns": 2793,
   "total_ipv4": 405,
   "total_ipv6": 169,
-  "total_doh": 1477,
+  "total_doh": 1475,
   "total_dot": 961,
   "total_dnscrypt": 357,
-  "total_standard": 2501,
+  "total_standard": 2499,
   "total_private": 15,
   "total_family": 38,
   "total_adblock": 152,
@@ -13,5 +13,5 @@
   "total_malware": 36,
   "total_freeshekan": 0,
   "total_sources": 2,
-  "last_updated": "2026-12-23T03:50:48.239818+00:00"
+  "last_updated": "2026-12-24T03:54:02.298835+00:00"
 }
