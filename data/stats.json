@@ -5,13 +5,13 @@
   "total_doh": 1475,
   "total_dot": 961,
   "total_dnscrypt": 357,
-  "total_standard": 2499,
+  "total_standard": 2500,
   "total_private": 15,
   "total_family": 38,
-  "total_adblock": 152,
+  "total_adblock": 151,
   "total_security": 60,
   "total_malware": 36,
   "total_freeshekan": 0,
   "total_sources": 2,
-  "last_updated": "2026-12-29T05:06:25.489908+00:00"
+  "last_updated": "2026-12-30T03:56:09.681235+00:00"
 }
