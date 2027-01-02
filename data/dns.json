@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-30T03:56:09.681264+00:00",
-  "total": 2793,
+  "updated_at": "2027-01-02T03:53:05.901453+00:00",
+  "total": 2795,
   "categories": {
     "AdBlock": 151,
     "Adult Filter": 37,
@@ -9,7 +9,7 @@
     "Malware": 36,
     "Private": 15,
     "Security": 60,
-    "Standard": 2500,
+    "Standard": 2502,
     "Unfiltered": 68
   },
   "dns": [
@@ -47899,6 +47899,29 @@
       "hostname": "rdnls.ru"
     },
     {
+      "id": "cf5e4508b759e2c939ac5cf452fa5903",
+      "address": "dns.reaslity.com",
+      "type": "DoH",
+      "provider": "reaslity",
+      "name": "reaslity",
+      "sources": [
+        "curl"
+      ],
+      "categories": [
+        "Standard"
+      ],
+      "protocols": [
+        "DNS",
+        "DoH"
+      ],
+      "status": "active",
+      "doh_url": "https://dns.reaslity.com/dns-query",
+      "description": "DoH server provided by Reaslity",
+      "hostname": "dns.reaslity.com",
+      "port": 443,
+      "path": "/dns-query"
+    },
+    {
       "id": "21837cfc4383c8e615d6a4557fde0b73",
       "address": "dns.redhosting.com.ar",
       "type": "DoH",
@@ -61714,6 +61737,29 @@
       "hostname": "quad9.net",
       "port": 443,
       "path": "/news/blog/doh-with-quad9-dns-servers"
+    },
+    {
+      "id": "580a68a6c592cb8a5befc5139fd155a4",
+      "address": "dns.reaslity.com",
+      "type": "DoH",
+      "provider": "sign in",
+      "name": "sign in",
+      "sources": [
+        "curl"
+      ],
+      "categories": [
+        "Standard"
+      ],
+      "protocols": [
+        "DNS",
+        "DoH"
+      ],
+      "status": "active",
+      "doh_url": "https://dns.reaslity.com/dns/politicas",
+      "description": "DoH server provided by Sign in",
+      "hostname": "dns.reaslity.com",
+      "port": 443,
+      "path": "/dns/politicas"
     },
     {
       "id": "6e9d90fd5f1031db4b09f1977c6949cc",
